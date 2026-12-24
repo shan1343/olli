@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <!-- driver.js 1.3.6
+The MIT License
+
+Copyright (c) Kamran Ahmed
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+    -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCIgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI+PHRpdGxlPuyYrOumrCDCtyDrgqDqsK/sp5M8L3RpdGxlPjxzdHlsZT5AbWVkaWEocHJlZmVycy1jb2xvci1zY2hlbWU6ZGFyayl7LmRheXtkaXNwbGF5Om5vbmV9Lm5pZ2h0e2Rpc3BsYXk6aW5saW5lfX08L3N0eWxlPjxnIGNsYXNzPSJkYXkiPjxwYXRoIGZpbGw9IiNmZmM5M2MiIHN0cm9rZT0iIzEwMmQ2YyIgc3Ryb2tlLXdpZHRoPSIyLjMiIGQ9Ik0xMyAyNCAyIDE2UTAgMzEgMTQgMzZNMzUgMjQgNDYgMTZRNDggMzEgMzQgMzYiLz48cGF0aCBmaWxsPSIjZmZjOTNjIiBzdHJva2U9IiMxMDJkNmMiIHN0cm9rZS13aWR0aD0iMi41IiBkPSJNOSAyNVE5IDEyIDI0IDEyVDM5IDI1VjMxUTM5IDQ0IDI0IDQ0VDkgMzFaIi8+PHBhdGggZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjAiIGQ9Ik0xMSAyNlExMSAxNiAyNCAyMVEzNyAxNiAzNyAyNkMzNyAzOCAxMSAzOCAxMSAyNloiLz48Y2lyY2xlIGZpbGw9IiMxMDJkNmMiIGN4PSIxOCIgY3k9IjI1LjUiIHI9IjMuOCIvPjxjaXJjbGUgZmlsbD0iIzEwMmQ2YyIgY3g9IjMwIiBjeT0iMjUuNSIgcj0iMy44Ii8+PHBhdGggZmlsbD0iIzEwMmQ2YyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjAiIGQ9Ik0yMSAzMCAyNCAyNyAyNyAzMCAyNCAzNFoiLz48cGF0aCBmaWxsPSIjMjg1NWYzIiBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iMCIgZD0iTTExIDM0UTI0IDM5IDM3IDM0TDM0IDQxUTI0IDQ2IDE0IDQxWiIvPjxwYXRoIGZpbGw9IiMyODU1ZjMiIHN0cm9rZT0iIzEwMmQ2YyIgc3Ryb2tlLXdpZHRoPSIyLjYiIGQ9Ik0zIDEwIDIzIDIgNDUgOCAyNSAxNloiLz48L2c+PGcgY2xhc3M9Im5pZ2h0IiBkaXNwbGF5PSJub25lIj48cGF0aCBmaWxsPSIjZmZjOTNjIiBzdHJva2U9IiNkM2UyZmYiIHN0cm9rZS13aWR0aD0iMi4zIiBkPSJNMTMgMjQgMiAxNlEwIDMxIDE0IDM2TTM1IDI0IDQ2IDE2UTQ4IDMxIDM0IDM2Ii8+PHBhdGggZmlsbD0iI2ZmYzkzYyIgc3Ryb2tlPSIjZDNlMmZmIiBzdHJva2Utd2lkdGg9IjIuNSIgZD0iTTkgMjVROSAxMiAyNCAxMlQzOSAyNVYzMVEzOSA0NCAyNCA0NFQ5IDMxWiIvPjxwYXRoIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIwIiBkPSJNMTEgMjZRMTEgMTYgMjQgMjFRMzcgMTYgMzcgMjZDMzcgMzggMTEgMzggMTEgMjZaIi8+PGNpcmNsZSBmaWxsPSIjMTAyZDZjIiBjeD0iMTgiIGN5PSIyNS41IiByPSIzLjgiLz48Y2lyY2xlIGZpbGw9IiMxMDJkNmMiIGN4PSIzMCIgY3k9IjI1LjUiIHI9IjMuOCIvPjxwYXRoIGZpbGw9IiMxMDJkNmMiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIwIiBkPSJNMjEgMzAgMjQgMjcgMjcgMzAgMjQgMzRaIi8+PHBhdGggZmlsbD0iIzc3OWZmZiIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjAiIGQ9Ik0xMSAzNFEyNCAzOSAzNyAzNEwzNCA0MVEyNCA0NiAxNCA0MVoiLz48cGF0aCBmaWxsPSIjMjg1NWYzIiBzdHJva2U9IiNkM2UyZmYiIHN0cm9rZS13aWR0aD0iMi42IiBkPSJNMyAxMCAyMyAyIDQ1IDggMjUgMTZaIi8+PC9nPjwvc3ZnPg==" />
+    <title>올리 · 입학부터 졸업까지</title>
+    <script>
+      try {
+        const dark = localStorage.getItem('graduation.theme') === 'dark'
+        document.documentElement.classList.toggle('dark', dark)
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+      } catch {}
+    </script>
+    <script>
+      // Which screen opens first: the same choice as firstDemoVisit() in owl/visit.ts. It only picks the frame shown
+      // while loading and the files to fetch early, so a wrong guess costs a download and nothing else.
+      (function () {
+        const files = {"landing":["assets/index-BB7nutwa.js","assets/react-BR83dhEY.js","assets/index-CNQ8TYqr.css","assets/Gate-Dl4tXZh9.js","assets/usePageState-B-d6Bfcz.js","assets/KakaoNotice-DqLKG-KJ.js","assets/KakaoNotice-BxbxYM3n.css","assets/plan-landing-Dlg6UoXs.woff2"],"plan":["assets/index-BB7nutwa.js","assets/react-BR83dhEY.js","assets/index-CNQ8TYqr.css","assets/PlannerApp-DBHukmIe.js","assets/crsHistory-BBsGPeDh.js","assets/KakaoNotice-DqLKG-KJ.js","assets/KakaoNotice-BxbxYM3n.css","assets/motion-D5HdG3R-.js","assets/drag-CRJq8Y_3.js","assets/PlannerApp-DpJPFSvj.css"],"next":["assets/PlannerApp-DBHukmIe.js","assets/crsHistory-BBsGPeDh.js","assets/motion-D5HdG3R-.js","assets/drag-CRJq8Y_3.js","assets/PlannerApp-DpJPFSvj.css","assets/SnuTools-DwUx1eR1.js","assets/SnuAdvancedSearchModal-D5SLwtIW.js","assets/file-up-DW6TurVE.js","assets/tabs-BhqeP1cA.js","assets/OnboardingModal-BnHdizCD.js","assets/OnboardingModal-BtsVpanL.css","assets/plan-app-dFutgtt3.woff2"]}
+        const query = new URLSearchParams(location.search), entry = query.get('entry')
+        let seen = false
+        for (const store of ['localStorage', 'sessionStorage']) {
+          try { seen = seen || window[store].getItem('graduation.v34.entry') === 'seen' } catch {}
+        }
+        const first = '1' === '1' && !/^[abc]$/.test(query.get('home') || '') && !location.hash &&
+          entry !== 'skip' && entry !== 'map' && (entry === 'first' || !seen)
+        document.documentElement.dataset.boot = first ? 'landing' : 'plan'
+        function fetchFiles(list, later) {
+          for (const file of list) {
+            const link = document.createElement('link'), script = file.endsWith('.js')
+            link.rel = script ? 'modulepreload' : later ? 'prefetch' : 'preload'
+            if (!script) link.as = file.endsWith('.css') ? 'style' : 'font'
+            link.crossOrigin = ''
+            link.href = './' + file
+            document.head.append(link)
+          }
+        }
+        fetchFiles(first ? files.landing : files.plan)
+        if (first) addEventListener('message', function next(event) {
+          if (event.data !== 'olli:ready' || event.origin !== location.origin) return
+          removeEventListener('message', next)
+          fetchFiles(files.next, true)
+        })
+      })()
+    </script>
+    <style>
+      /* The frame of the first screen, painted before any script. It leaves when the real screen is there.
+         A system font: asking for the page's own here would take the line from the scripts. */
+      #boot { position: fixed; inset: 0; overflow: hidden; background: #f7f7f8; color: #64748b; font: 400 14px/1.45 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif; --line: rgba(15, 23, 42, .06); --pane: #fff; --edge: rgba(15, 23, 42, .08) }
+      .dark #boot { background: #0b0c0e; color: #a3b0c2; --line: rgba(255, 255, 255, .06); --pane: #111214; --edge: rgba(255, 255, 255, .07) }
+      #boot p { margin: 0 }
+      #boot button { padding: 0; border: 0; background: none; color: inherit; font: inherit; text-decoration: underline; cursor: pointer }
+      #boot .b-landing { display: none }
+      #boot i { display: block; border-radius: 8px; background: var(--line) }
+      #boot .b-plan { display: grid; grid-template-columns: 232px minmax(0, 1fr); height: 100%; box-sizing: border-box; padding: 12px 12px 12px 0 }
+      #boot .b-rail { display: grid; align-content: start; gap: 12px; padding: 14px 16px }
+      #boot .b-rail i { height: 32px }
+      #boot .b-main { display: grid; grid-template-rows: 44px 78px 44px 1fr; gap: 14px 16px; grid-template-columns: repeat(2, 1fr); padding: 28px 32px 0; border-radius: 12px; background: var(--pane); box-shadow: 0 0 0 1px var(--edge) }
+      #boot .b-main > :not(.b-term) { grid-column: 1 / -1 }
+      #boot .b-term { border-radius: 14px 14px 0 0 }
+      @media (max-width: 63.99rem) {
+        #boot .b-plan { grid-template-columns: minmax(0, 1fr); padding: 0 }
+        #boot .b-rail { display: none }
+        #boot .b-main { padding: 16px 16px 0; border-radius: 0 }
+        #boot .b-term { grid-column: 1 / -1 }
+        #boot .b-term + .b-term { display: none }
+      }
+      [data-boot=landing] #boot { display: grid; place-items: center; background: #e4eeff; color: #0f172a; font: 600 16px/1.5 sans-serif }
+      [data-boot=landing] #boot .b-plan { display: none }
+      [data-boot=landing] #boot .b-landing { display: block }
+      #boot:has(~ div .planner-loading button) { display: none }
+    </style>
+    <script type="module" crossorigin src="./assets/index-BB7nutwa.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/react-BR83dhEY.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-CNQ8TYqr.css">
+  </head>
+  <body>
+    <div id="boot" role="status">
+      <p class="b-landing">올리 · 입학부터 졸업까지</p>
+      <div class="b-plan">
+        <div class="b-rail"><i></i><i></i><i></i><i></i></div>
+        <div class="b-main"><p>계획을 불러오는 중…</p><i></i><i></i><i class="b-term"></i><i class="b-term"></i></div>
+      </div>
+    </div>
+    <div id="root"></div>
+  </body>
+</html>

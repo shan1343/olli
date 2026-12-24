@@ -1,0 +1,1 @@
+const t={code:"M3228.003900",terms:{"2026-2":{openSections:[{section:"001",capacity:80,cartCount:12,instructor:"박희재",language:"영어",status:"설강"}],cancellationCandidates:[],cancelledSections:[]}}};export{t as default};

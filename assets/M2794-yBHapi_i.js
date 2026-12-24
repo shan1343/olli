@@ -1,0 +1,1 @@
+const t={code:"M2794.003200",terms:{"2023-2":{openSections:[{section:"001",capacity:40,cartCount:27,instructor:"김민수",language:"한국어",status:"설강"}],cancellationCandidates:[],cancelledSections:[]},"2026-1":{openSections:[{section:"002",capacity:40,cartCount:9,instructor:"김민수",language:"한국어",status:"설강"}],cancellationCandidates:[],cancelledSections:[]}}};export{t as default};

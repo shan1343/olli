@@ -1,0 +1,1 @@
+const t={code:"M2794.003600",terms:{"2025-1":{openSections:[{section:"001",capacity:60,cartCount:48,instructor:"오주환",language:"영어",status:"설강"}],cancellationCandidates:[],cancelledSections:[]}}};export{t as default};
