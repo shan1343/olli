@@ -1,0 +1,527 @@
+import{r as d,j as b}from"./react-BR83dhEY.js";import{u as k}from"./usePageState-B-d6Bfcz.js";import{K as N}from"./KakaoNotice-B1sgl9GE.js";const Z=""+new URL("course-DgbdC3Yt.webp",import.meta.url).href,A=""+new URL("lunch-Cn9zMSJT.webp",import.meta.url).href,D=""+new URL("term-HG0iDuSh.webp",import.meta.url).href,z=""+new URL("walk-BEmOdWHa.webp",import.meta.url).href,T=""+new URL("wish-DVYVvQt8.webp",import.meta.url).href,S=""+new URL("s1_after_narrow-TzRFFikT.webp",import.meta.url).href,P=""+new URL("s1_after_wide-DT9Vmszp.webp",import.meta.url).href,E=""+new URL("s1_before_narrow-CR5L0e4c.webp",import.meta.url).href,R=""+new URL("s1_before_wide-DPmUuPR7.webp",import.meta.url).href,C=""+new URL("s2_after_narrow-aymf6g-P.webp",import.meta.url).href,L=""+new URL("s2_after_wide-C99H2CxX.webp",import.meta.url).href,G=""+new URL("s2_before_narrow-D-Gi63-g.webp",import.meta.url).href,H=""+new URL("s2_before_wide-BS2TNlkk.webp",import.meta.url).href,Y=""+new URL("s3_after_narrow-_VANsL1Z.webp",import.meta.url).href,B=""+new URL("s3_after_wide-FcOdq-O6.webp",import.meta.url).href,O=""+new URL("s3_before_narrow-qpDVHJNZ.webp",import.meta.url).href,W=""+new URL("s3_before_wide-7hczeBQ9.webp",import.meta.url).href,J=""+new URL("s4_after_narrow-DYncgTvq.webp",import.meta.url).href,Q=""+new URL("s4_after_wide-BOe6PKXm.webp",import.meta.url).href,X=""+new URL("s4_before_narrow-e4IEyMsO.webp",import.meta.url).href,F=""+new URL("s4_before_wide-Dwj_Wzmy.webp",import.meta.url).href,V=`<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0b1f4b"><link rel="icon" href="data:,">
+<title>올리 · 입학부터 졸업까지</title>
+<style>
+@font-face{font-family:Plan;src:url(__PLAN_FONT__) format('woff2');font-weight:100 900;font-display:swap}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden;overscroll-behavior:none;background:#fff}
+body{font:400 16px/1.55 Plan,sans-serif;color:#0f172a;word-break:keep-all;touch-action:pinch-zoom;--u:1px;--t:calc(1ms * var(--motion-scale,1));--out:cubic-bezier(.22,.8,.26,1)}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+[hidden]{display:none!important}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+:focus-visible{outline:3px solid #2563eb;outline-offset:3px}
+
+/* 머리: 로고, 네 학생의 차례, 가상 학생 */
+header{position:absolute;left:0;right:0;top:0;height:76px;z-index:3}
+#home{position:absolute;left:40px;top:20px;display:flex;align-items:center;gap:8px;height:36px;white-space:nowrap}
+#home img{width:32px;height:32px}
+#home b{font-size:19px;font-weight:800;letter-spacing:-.02em}
+#home span{font-size:13px;color:#64748b;margin-left:2px}
+#virtual{position:absolute;right:40px;top:28px;font-size:13px;line-height:20px;color:#64748b;transition:opacity calc(300 * var(--t))}
+nav{position:absolute;left:50%;top:20px;transform:translateX(-50%);display:flex;gap:18px}
+.step{display:grid;grid-template-columns:36px 36px;column-gap:3px;justify-items:stretch}
+.step>span{grid-column:1/-1;font-size:13px;line-height:20px;color:#94a3b8;white-space:nowrap;transition:color calc(300 * var(--t))}
+.step.on>span{color:#0f172a;font-weight:700}
+.step:first-child,.step:last-child{grid-template-columns:36px}
+.seg{position:relative;height:16px}
+.seg::after{content:'';position:absolute;left:0;right:0;top:6px;height:3px;border-radius:2px;background:#e2e8f0;transition:background calc(300 * var(--t))}
+.seg.done::after{background:#94a3b8}
+.seg[aria-current]::after{background:#2563eb}
+.seg[aria-disabled]{cursor:default}
+
+/* 네 학생: 학생의 말과 그 대답이 한 덩어리, 옆에 똑바로 놓은 앱 화면 하나 */
+main{position:absolute;inset:0}
+.case{position:absolute;left:0;right:0;top:76px;bottom:0;display:grid;grid-template-columns:470px minmax(0,1fr);column-gap:48px;align-content:center;align-items:start;padding:0 max(56px,calc(50% - 640px)) 40px;visibility:hidden;opacity:0;transform:translateX(40px);
+ transition:opacity calc(420 * var(--t)) var(--out),transform calc(520 * var(--t)) var(--out),visibility 0s calc(520 * var(--t))}
+.case.past{transform:translateX(-40px)}
+.case.on{visibility:visible;opacity:1;transform:none;transition:opacity calc(360 * var(--t)) var(--out),transform calc(520 * var(--t)) var(--out),visibility 0s}
+.who{font-size:16px;color:#64748b;margin-bottom:14px}
+.who b{color:#0f172a;font-weight:700;margin-right:8px}
+.worry{display:inline-block;background:#f1f4f8;border-radius:24px 24px 24px 6px;padding:22px 26px;font-size:25px;line-height:1.5;font-weight:700;letter-spacing:-.022em;text-wrap:balance}
+.worry span,.reply h2 span{display:block;text-wrap:balance}
+/* 학생의 말이 먼저 나와 잠깐 머물고, 그다음에 화면이 올라온다. */
+.case.on .worry{animation:say calc(480 * var(--t)) var(--out) calc(180 * var(--t)) both}
+@keyframes say{from{opacity:0;transform:translateY(14px) scale(.96)}}
+.reply{margin-top:28px}
+.reply>div>*{opacity:0;transform:translateY(10px);transition:opacity calc(360 * var(--t)) var(--out),transform calc(460 * var(--t)) var(--out)}
+.reply h2{font-size:22px;line-height:1.55;font-weight:750;letter-spacing:-.02em}
+.reply h2 span+span{margin-top:4px}
+.reply .by{margin-bottom:8px;font-size:14px;font-weight:600;color:#64748b}
+.case.answer .reply>div>*{opacity:1;transform:none;transition-delay:calc(420 * var(--t))}
+.case.answer .reply h2{transition-delay:calc(560 * var(--t))}
+figure{display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr);min-width:0;height:var(--tall);container-type:size}
+.shot{grid-area:1/1;min-width:0;min-height:0;display:flex;justify-content:center;align-items:center;transition:opacity calc(420 * var(--t)) var(--out),transform calc(620 * var(--t)) var(--out)}
+/* 화면 그림은 자르거나 늘리지 않는다. 틀은 그림 크기에 맞춘다. */
+.frame{position:relative;flex:none;width:min(100cqw,calc(100cqh * var(--ratio)),var(--full));aspect-ratio:var(--ratio);border-radius:14px;background:#fff;box-shadow:0 0 0 1px #0f172a17,0 2px 6px #0f172a0a,0 24px 60px -20px #0f172a2e}
+.frame img{display:block;width:100%;height:100%;border-radius:14px}
+.after{opacity:0;transform:translateY(22px)}
+.case.on .before{animation:rise calc(620 * var(--t)) var(--out) calc(1150 * var(--t)) both}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}}
+.case.answer .before{opacity:0;transform:translateY(-10px);animation:none}
+.case.answer .after{opacity:1;transform:none;transition-delay:calc(120 * var(--t))}
+/* 여는 장면: 네 걱정이 차례로 쌓인다. */
+.case.open{display:flex;flex-direction:column;justify-content:center;align-items:center;padding:0 20px 24px}
+.stack{display:flex;flex-direction:column;align-items:flex-start;gap:20px}
+.open .who{margin-bottom:8px;font-size:15px}
+.open .worry{font-size:23px;padding:14px 22px;border-radius:6px 20px 20px 20px}
+.open .worry span{display:inline}
+.case.open.on .say{animation:say calc(420 * var(--t)) var(--out) calc(var(--d) * var(--t)) both}
+.case.open.on .worry{animation:none}
+/* 걱정은 떠다니는 유령이 말한다. 움직임을 줄이면 멈춘 그림이다. */
+.open .say{position:relative;padding-left:66px}
+.open .ghost{position:absolute;left:0;bottom:0;width:58px;height:auto;animation:bob calc(2600 * var(--t)) ease-in-out calc(var(--d) * var(--t)) infinite alternate}
+@keyframes bob{from{transform:translateY(-6px) rotate(-3deg)}to{transform:translateY(4px) rotate(3deg)}}
+.note{margin-top:22px;font-size:13px;color:#64748b}
+
+/* 남색 판. 소개 영상과 같은 남색, 흰 말, 졸업 직전만 노랑. */
+body.navy{background:#0b1f4b;color:#fff}
+.navy #home span,.navy #virtual,.navy .who,.navy .note{color:#b9c6e6}
+.navy .step>span{color:#8496c2}.navy .step.on>span,.navy .who b{color:#fff}
+.navy .seg::after{background:#2a3d6c}.navy .seg.done::after{background:#7182ad}.navy .seg[aria-current]::after{background:#ffcf3d}
+.navy .worry{background:#fff;color:#0b1f4b}
+.navy .grad .worry,.navy .say.grad .worry{background:#ffcf3d}
+.navy .reply .by{color:#ffcf3d}
+.navy .frame{box-shadow:0 2px 6px #0003,0 24px 60px -16px #0007}
+.navy #next{background:#2563eb}
+.navy .name,.navy .name.quiet,.navy #how{color:#fff}
+.navy #mine,.navy #play{border-color:#fff}
+.navy :focus-visible{outline-color:#ffcf3d}
+/* 답에서 볼 줄 */
+.mark{position:absolute;border:2px solid #2563eb;border-radius:10px;box-shadow:0 0 0 5px #2563eb1f;opacity:0;transform:scale(1.04);pointer-events:none;transition:opacity calc(200 * var(--t)),transform calc(420 * var(--t)) var(--out)}
+.case.answer .mark{opacity:1;transform:none;transition-delay:calc(800 * var(--t))}
+#next{position:absolute;z-index:2;height:50px;min-width:160px;padding:0 24px;border-radius:12px;background:#0f172a;color:#fff;font-size:16px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:10px}
+#next svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+@media (max-aspect-ratio:93/100){
+ header{height:108px}
+ #home{left:20px;top:14px}#home span{font-size:12px}
+ #virtual{right:20px;top:22px}
+ nav{left:20px;right:20px;top:56px;transform:none;gap:8px}
+ .step{flex:1;grid-template-columns:1fr 1fr}.step:first-child,.step:last-child{flex:0 0 28px;grid-template-columns:1fr}
+ .step>span{font-size:12px}
+ /* 말, 대답, 화면이 위에서부터 붙어 내려온다. */
+ .case{top:108px;display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;padding:10px 18px 82px}
+ .who{margin-bottom:8px;font-size:13px}
+ .worry{font-size:19px;padding:12px 16px;border-radius:18px 18px 18px 5px}
+ .case.open{justify-content:center;padding:0 18px 60px}
+ .stack{gap:14px}
+ .open .say{padding-left:50px}.open .ghost{width:44px}
+ .open .who{font-size:13px;margin-bottom:5px}
+ .open .worry{font-size:16px;padding:11px 14px;border-radius:5px 16px 16px 16px}
+ .open .worry span{display:block}
+ .note{margin-top:14px;font-size:12px}
+ .reply{display:grid;grid-template-rows:0fr;margin-top:0;transition:grid-template-rows calc(420 * var(--t)) var(--out),margin calc(420 * var(--t)) var(--out)}
+ .reply>div{min-height:0;overflow:hidden}
+ .case.answer .reply{grid-template-rows:1fr;margin-top:12px}
+ .reply h2{font-size:17px}
+ .reply h2 span+span{margin-top:2px}
+ .reply .by{margin-bottom:4px;font-size:12px}
+ figure{flex:none;margin-top:14px}
+ .shot{align-items:flex-start}
+ #next{left:18px;right:18px;bottom:18px}
+}
+@media (max-aspect-ratio:93/100) and (max-height:720px){.worry{font-size:17px}.reply h2{font-size:15px}}
+
+/* 마지막 장면: 앱 화면 다섯 조각과 두 시작 단추. 1310x850(휴대폰 390x720) 판을 창에 맞춰 키운다. */
+#last{position:absolute;left:0;top:0;transform-origin:0 0;transform:scale(var(--k));visibility:hidden;opacity:0;transition:opacity calc(420 * var(--t)) var(--out),visibility 0s calc(420 * var(--t))}
+#last.on{visibility:visible;opacity:1;transition:opacity calc(600 * var(--t)) var(--out) calc(100 * var(--t)),visibility 0s}
+.piece{position:absolute;border-radius:10px;background:#fff;box-shadow:0 6px 22px #0f172a14;display:flex;align-items:center;overflow:hidden;border:1px solid #dde1e8}
+.piece img{display:block;width:100%;flex:none}
+.name{position:absolute;text-align:center;font-weight:700;color:#0b2253;white-space:nowrap;line-height:1.4}
+.name.quiet{font-weight:600;color:#475569}
+#last.on .piece,#last.on .name{animation:rise calc(640 * var(--t)) var(--out) calc(var(--d) * var(--t)) both}
+#how{position:absolute;text-align:center;font-weight:750;color:#0b2253;line-height:1.4}
+.start{position:absolute;text-align:center;border-radius:15px;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.3}
+.start b{font-weight:800}.start small{font-weight:600}
+#ask{background:#2563eb;color:#fff}
+#mine,#play{background:#ffc93c;color:#0b2253;border:4px solid #0b2253}
+button[data-cue].start{outline:3px solid #ffc93c;outline-offset:2px}
+#mine[data-cue]{animation:pulse calc(1700 * var(--t)) ease-in-out infinite}
+/* 둘러보기를 누르면 마지막 장면을 덮고 네 학생 가운데 한 명을 고른다. */
+#who{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:#0b1f4b;z-index:2}
+#who[hidden]{display:none}
+#who h2{margin:0 0 8px;color:#fff;font-size:25px}
+#who button{width:min(560px,calc(100% - 32px));min-height:76px;padding:11px 20px;border-radius:15px;background:#fff;color:#0b2253;text-align:left;line-height:1.4}
+#who button b{display:block;font-weight:800;font-size:18px}#who button span{display:block;font-weight:600;font-size:15.5px;color:#334155}
+#who button[data-cue]{outline:3px solid #ffc93c;outline-offset:2px}
+#who #back{width:auto;min-height:44px;padding:6px 22px;background:transparent;color:#fff;font-weight:700;font-size:16px}
+@keyframes pulse{50%{outline-offset:7px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+</style>
+<body class="navy">
+<div class="sr"><h1>올리 · 입학부터 졸업까지</h1><p id="spoken" aria-live="polite"></p></div>
+<header>
+ <button type="button" id="home" aria-label="올리 · 입학부터 졸업까지"><img alt="" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCIgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI+PHRpdGxlPuyYrOumrCDCtyDrgqDqsK/sp5M8L3RpdGxlPjxwYXRoIGZpbGw9IiNmZmM5M2MiIHN0cm9rZT0iIzEwMmQ2YyIgc3Ryb2tlLXdpZHRoPSIyLjE1IiBkPSJNMTQgMjVROCAyMyA0IDE2QzMgMTQgMS43IDE0LjMgMS43IDE4LjNRMS43IDMxIDE0IDM1WiBNMzQgMjVRNDAgMjMgNDQgMTZDNDUgMTQgNDYuMyAxNC4zIDQ2LjMgMTguM1E0Ni4zIDMxIDM0IDM1WiIvPjxwYXRoIGZpbGw9IiNmZmM5M2MiIHN0cm9rZT0iIzEwMmQ2YyIgc3Ryb2tlLXdpZHRoPSIyLjE1IiBkPSJNOS40IDI0QzkuNCA3LjUgMzguNiA3LjUgMzguNiAyNFYzMUMzOC42IDQ5IDkuNCA0OSA5LjQgMzFaIi8+PHBhdGggZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjAiIGQ9Ik0xMS42IDI1QzExLjYgMTcuNCAxOCAxNy4xIDI0IDIxQzMwIDE3LjEgMzYuNCAxNy40IDM2LjQgMjVDMzYuNCAzNy41IDExLjYgMzcuNSAxMS42IDI1WiIvPjxjaXJjbGUgZmlsbD0iIzEwMmQ2YyIgY3g9IjE4IiBjeT0iMjUiIHI9IjMuMiIvPjxjaXJjbGUgZmlsbD0iI2ZmZmZmZiIgY3g9IjE5IiBjeT0iMjMuOSIgcj0iMC44OSIvPjxjaXJjbGUgZmlsbD0iIzEwMmQ2YyIgY3g9IjMwIiBjeT0iMjUiIHI9IjMuMiIvPjxjaXJjbGUgZmlsbD0iI2ZmZmZmZiIgY3g9IjMxIiBjeT0iMjMuOSIgcj0iMC44OSIvPjxwYXRoIGZpbGw9IiMxMDJkNmMiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIwIiBkPSJNMjEuNCAyOCAyNCAyNi4xIDI2LjYgMjggMjQgMzEuNFoiLz48cGF0aCBmaWxsPSIjMjg1NWYzIiBzdHJva2U9IiMxMDJkNmMiIHN0cm9rZS13aWR0aD0iMS45IiBkPSJNMzEuNiAzNyAzNyAzMyA0NC4yIDM5LjUgMzkuOSA0MCAzOSA0NC41WiIvPjxwYXRoIGZpbGw9IiMyODU1ZjMiIHN0cm9rZT0iIzEwMmQ2YyIgc3Ryb2tlLXdpZHRoPSIxLjQiIGQ9Ik0xMC4zIDMyUTI0IDM4LjcgMzcuNyAzMkwzNi4yIDM4UTI0IDQ0LjEgMTEuOCAzOFoiLz48cGF0aCBmaWxsPSIjMTAyZDZjIiBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iMCIgZD0iTTEwLjUgMTAgMzYgOCAzNiAxN1EyNCAxMy4yIDExIDE5WiIvPjxwYXRoIGZpbGw9IiMyODU1ZjMiIHN0cm9rZT0iIzEwMmQ2YyIgc3Ryb2tlLXdpZHRoPSIyLjEiIGQ9Ik0zLjUgMTAuNyAyMiAyIDQzLjUgNyAyNSAxNS43WiIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmYzkzYyIgc3Ryb2tlLXdpZHRoPSIxLjkiIGQ9Ik0yNCA4LjggMzkuNyAxMFYxNSIvPjxjaXJjbGUgZmlsbD0iI2ZmYzkzYyIgY3g9IjM5LjciIGN5PSIxNS42IiByPSIxLjY1Ii8+PC9zdmc+"><b>올리</b><span>졸업계획 앱</span></button>
+ <nav aria-label="장면"></nav>
+ <div id="virtual">가상 학생의 예</div>
+</header>
+<main></main>
+<div id="last">
+ <button type="button" id="ask" class="start" aria-label="가상 학생으로 둘러보기" hidden><b>가상 학생으로 둘러보기</b><small>입력 없이 바로 보기</small></button>
+ <button type="button" id="mine" class="start" aria-label="내 학과로 시작하기" hidden><b>내 학과로 시작하기</b><small>학과와 학번 직접 입력</small></button>
+ <button type="button" id="play" class="start" aria-label="시작" hidden><b>시작</b></button>
+ <div id="who" role="group" aria-labelledby="whoTitle" hidden><h2 id="whoTitle">누구로 해 볼까요?</h2><button type="button" id="back">뒤로</button></div>
+</div>
+<button type="button" id="next"><span></span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+<script>
+'use strict'
+// 네 학생은 모두 가상 학생이다. 과목과 숫자는 앱이 실제로 낸 답이다. 근거: runs/story-1224/네학생/사례.md
+const cases = [
+ { id: 's1', kind: '신입생', who: '경제학부 26학번 · 2026년 2월', worry: '첫 수강신청인데 나 뭐부터 들어야 해?',
+  answer: '꼭 채워야 할 칸부터 보면 돼요. 외국어와 수학 칸에 하나씩 골라 담아 봐요.',
+  alt: ['두 과목만 담긴 2026-1 학기', '일곱 줄 17학점이 담긴 2026-1 학기'] },
+ { id: 's2', kind: '복학생', who: '원자핵공학과 23학번', worry: '복학했더니 공학물리 기초가 바뀌었대. 나 뭘 들어야 돼?',
+  answer: '공학물리 기초는 핵공학 물리 기초로 바뀌었어요. 2027년 1학기에 이 과목을 들으면 돼요.',
+  alt: ['공학물리 기초를 찾은 빠른 검색 결과', '핵공학 물리 기초로 바뀌었다는 과목 안내'] },
+ { id: 's3', kind: '재학생', who: '기계공학부 22학번 · 수강신청 연습', worry: '응용열역학 정원 찼어. 나 이러면 졸업 밀려?',
+  answer: '응용열역학을 못 잡아도 괜찮아요. 전공선택 2학점을 다른 과목으로 채우면 계획대로 졸업할 수 있어요.',
+  alt: ['응용열역학 정원 초과라고 뜬 연습 신청 결과', '음향시스템공학개론을 담아 졸업 가능이 된 졸업요건'] },
+ { id: 's4', kind: '졸업 직전', who: '경영학과 23학번', worry: '이번 학기면 130학점인데 왜 졸업이 안 된대?',
+  answer: '학점은 이번 학기로 다 차요. 체육 실기 한 과목만 더 들으면 돼요.',
+  alt: ['전체 130/130인데 체육 실기 1과목 부족으로 졸업 불가', '테니스초급을 넣어 전체 131/130, 졸업 가능'] },
+]
+// 마지막 장면: 가상 학생으로 찍은 앱 화면 다섯 조각.
+const pieces = { wish: '__SHOT_wish__', course: '__SHOT_course__', term: '__SHOT_term__', walk: '__SHOT_walk__', lunch: '__SHOT_lunch__' }
+const labels = { wish: '졸업 진단', course: '개설 이력', term: '로드맵', walk: '이동 시간', lunch: '시간표' }
+
+// 화면 그림과 크기, 볼 곳. 네학생/앱장면/값넣기.mjs 가 이 한 줄을 다시 쓴다.
+const art = {s1_after_narrow:['__SHOT_s1_after_narrow__',656,1020],s1_after_wide:['__SHOT_s1_after_wide__',1116,872],s1_before_narrow:['__SHOT_s1_before_narrow__',656,436],s1_before_wide:['__SHOT_s1_before_wide__',1116,392],s2_after_narrow:['__SHOT_s2_after_narrow__',732,934,[28,437,676,142]],s2_after_wide:['__SHOT_s2_after_wide__',1120,890,[28,437,1064,142]],s2_before_narrow:['__SHOT_s2_before_narrow__',732,606],s2_before_wide:['__SHOT_s2_before_wide__',1120,606],s3_after_narrow:['__SHOT_s3_after_narrow__',810,840,[51,618,446,168]],s3_after_wide:['__SHOT_s3_after_wide__',1230,813,[63,618,446,132]],s3_before_narrow:['__SHOT_s3_before_narrow__',810,624],s3_before_wide:['__SHOT_s3_before_wide__',1230,540],s4_after_narrow:['__SHOT_s4_after_narrow__',900,936,[75,690,312,168]],s4_after_wide:['__SHOT_s4_after_wide__',1230,909,[87,690,312,132]],s4_before_narrow:['__SHOT_s4_before_narrow__',900,1092],s4_before_wide:['__SHOT_s4_before_wide__',1230,921]}
+
+const $ = id => document.getElementById(id)
+const make = (tag, cls, parent, text) => {
+  const el = document.createElement(tag)
+  if (cls) el.className = cls
+  if (text != null) el.textContent = text
+  parent?.append(el)
+  return el
+}
+// srcdoc has its own cascade. Run CSS from the host's duration multiplier.
+const motionScale = parseFloat(parent.getComputedStyle(parent.document.documentElement).getPropertyValue('--motion-scale')) || 1
+document.documentElement.style.setProperty('--motion-scale', String(motionScale))
+const reduce = matchMedia('(prefers-reduced-motion: reduce)')
+// The sample student exists only in the public demo.
+const sample = frameElement?.dataset.sample === 'true'
+const narrow = matchMedia('(max-aspect-ratio:93/100)')
+// 0은 여는 장면, 그 뒤로 학생마다 걱정과 답, 마지막이 시작 장면이다.
+const FINAL = cases.length * 2 + 1
+const who_ = i => Math.max(0, Math.floor((i - 1) / 2))
+// 뜻이 한 덩어리인 말은 줄이 갈리지 않게 붙여 둔다.
+const GLUE = ['공학물리 기초가', '공학물리 기초는', '핵공학 물리 기초로', '2027년 1학기에', '이 과목을 들으면 돼요.', '못 잡아도 괜찮아요.', '전공선택 2학점을', '다른 과목으로', '졸업할 수 있어요.', '하나씩 골라 담아 봐요.', '한 과목만', '더 들으면 돼요.', '뭘 들어야 돼?', '뭐부터 들어야 해?', '졸업이 안 된대?', '졸업 밀려?', '이번 학기면', '130학점인데', '이번 학기로', '다 차요.']
+const lines = (el, text) => {
+  for (const part of text.match(/[^.?!]+[.?!]+/g) ?? [text]) {
+    make('span', '', el, GLUE.reduce((t, g) => t.replace(g, g.replaceAll(' ', '\\u00a0')), part.trim()))
+    el.append(' ')
+  }
+}
+
+const main = document.querySelector('main'), nav = document.querySelector('nav'), last = $('last'), next = $('next')
+const segs = []
+{
+  const step = make('div', 'step', nav)
+  make('span', '', step, '걱정')
+  segs.push(segment(step, '네 학생의 걱정'))
+}
+cases.forEach(one => {
+  const step = make('div', 'step', nav)
+  make('span', '', step, one.kind)
+  for (const label of [one.kind + ' 걱정', one.kind + ' 답']) segs.push(segment(step, label))
+})
+{
+  const step = make('div', 'step', nav)
+  make('span', '', step, '시작')
+  segs.push(segment(step, '어떻게 시작할까요?'))
+}
+function segment(step, label) {
+  const i = segs.length, el = make('button', 'seg', step)
+  el.type = 'button'
+  el.id = 'point' + i
+  el.title = label
+  el.setAttribute('aria-label', label)
+  el.onclick = () => { if (allowed(i) === i) go(i) }
+  return el
+}
+
+const ghosts = ['data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxODAgMTgwIiB3aWR0aD0iMTgwIiBoZWlnaHQ9IjE4MCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiByb2xlPSJpbWciPjx0aXRsZT7soITqs7Ug7ZWE7IiYIMK3IOuMgOq4sDwvdGl0bGU+PGRlc2M+7KCE7ZWEIOydtOqxsCDslrjsoJwg7Je066as7KeAPzwvZGVzYz48ZyB0cmFuc2Zvcm09InJvdGF0ZSgtNiA5MCA5MikiPjxwYXRoIGQ9Ik0zMCAxMzNWOTRDMzAgMTkgMTUwIDE5IDE1MCA5NFYxMzNDMTUwIDE2MiAxMTEgMTY0IDExMCAxMzVDMTEwIDE2NSA3MCAxNjUgNzAgMTM1QzY5IDE2NCAzMCAxNjIgMzAgMTMzWiIgZmlsbD0iI2E0ZTJmZiIgc3Ryb2tlPSIjMTAyZDZjIiBzdHJva2Utd2lkdGg9IjQiLz48cGF0aCBmaWxsPSIjMTAyZDZjIiBvcGFjaXR5PSIuMTIiIGQ9Ik0zNSAxMjdRNTAgMTU0IDczIDEyNVE5MiAxNTEgMTExIDEyNVExMzIgMTQ5IDE0NyAxMTlRMTUxIDE2MCAxMTIgMTUzTDEwOCAxNDRRODcgMTcyIDcwIDE0M1E0NCAxNjggMzUgMTI3WiIvPjxwYXRoIGQ9Ik00MCA4NFE0NSA2MSA2NCA1NlE0OCA2OCA0NyA4NFoiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSI0Ii8+PGVsbGlwc2UgY3g9Ijc1IiBjeT0iODciIHJ4PSI4LjUiIHJ5PSIxMiIgZmlsbD0iIzEwMmQ2YyIvPjxlbGxpcHNlIGN4PSI3OCIgY3k9IjkwIiByeD0iMyIgcnk9IjMuOCIgZmlsbD0iI2ZmZmZmZiIvPjxlbGxpcHNlIGN4PSIxMDUiIGN5PSI4NyIgcng9IjguNSIgcnk9IjEyIiBmaWxsPSIjMTAyZDZjIi8+PGVsbGlwc2UgY3g9IjEwOCIgY3k9IjkwIiByeD0iMyIgcnk9IjMuOCIgZmlsbD0iI2ZmZmZmZiIvPjxwYXRoIGQ9Ik00OCAxMTZoMTZtLTE2IDhoMjciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI4NTVmMyIgc3Ryb2tlLXdpZHRoPSIzLjUiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg5MCA0NSkgcm90YXRlKC03KSI+PHJlY3QgeD0iLTI4IiB5PSItMiIgd2lkdGg9IjU2IiBoZWlnaHQ9IjIxIiByeD0iMiIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjMTAyZDZjIiBzdHJva2Utd2lkdGg9IjMiLz48cGF0aCBkPSJNLTE5IDJ2MTRNLTcgMnYxNE03IDJ2MTRNMTkgMnYxNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjg1NWYzIiBzdHJva2Utd2lkdGg9IjYiLz48cGF0aCBkPSJNLTMyIDIwSDMyIiBmaWxsPSJub25lIiBzdHJva2U9IiMxMDJkNmMiIHN0cm9rZS13aWR0aD0iNSIvPjxnIHRyYW5zZm9ybT0iIj48cGF0aCBkPSJNLTM1IDAgMCAtMTggMzUgMFoiIGZpbGw9IiNmZmM5M2MiIHN0cm9rZT0iIzEwMmQ2YyIgc3Ryb2tlLXdpZHRoPSIzIi8+PGVsbGlwc2UgY3g9IjAiIGN5PSItNyIgcng9IjMiIHJ5PSIzIiBmaWxsPSIjMTAyZDZjIi8+PC9nPjwvZz48L2c+PC9zdmc+','data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxODAgMTgwIiB3aWR0aD0iMTgwIiBoZWlnaHQ9IjE4MCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiByb2xlPSJpbWciPjx0aXRsZT7tlZnquLAgwrcg64yA6riwPC90aXRsZT48ZGVzYz7sobjsl4Ug67CA66as66m0IOyViOuPvD88L2Rlc2M+PGcgdHJhbnNmb3JtPSJyb3RhdGUoNiA5MCA5MikiPjxwYXRoIGQ9Ik0zMCAxMzNWOTRDMzAgMTkgMTUwIDE5IDE1MCA5NFYxMzNDMTUwIDE2MiAxMTEgMTY0IDExMCAxMzVDMTEwIDE2NSA3MCAxNjUgNzAgMTM1QzY5IDE2NCAzMCAxNjIgMzAgMTMzWiIgZmlsbD0iI2Q5YzdmZiIgc3Ryb2tlPSIjMTAyZDZjIiBzdHJva2Utd2lkdGg9IjQiLz48cGF0aCBmaWxsPSIjMTAyZDZjIiBvcGFjaXR5PSIuMTIiIGQ9Ik0zNSAxMjdRNTAgMTU0IDczIDEyNVE5MiAxNTEgMTExIDEyNVExMzIgMTQ5IDE0NyAxMTlRMTUxIDE2MCAxMTIgMTUzTDEwOCAxNDRRODcgMTcyIDcwIDE0M1E0NCAxNjggMzUgMTI3WiIvPjxwYXRoIGQ9Ik00MCA4NFE0NSA2MSA2NCA1NlE0OCA2OCA0NyA4NFoiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSI0Ii8+PGVsbGlwc2UgY3g9Ijc1IiBjeT0iODciIHJ4PSI4LjUiIHJ5PSIxMiIgZmlsbD0iIzEwMmQ2YyIvPjxlbGxpcHNlIGN4PSI3MiIgY3k9IjkwIiByeD0iMyIgcnk9IjMuOCIgZmlsbD0iI2ZmZmZmZiIvPjxlbGxpcHNlIGN4PSIxMDUiIGN5PSI4NyIgcng9IjguNSIgcnk9IjEyIiBmaWxsPSIjMTAyZDZjIi8+PGVsbGlwc2UgY3g9IjEwMiIgY3k9IjkwIiByeD0iMyIgcnk9IjMuOCIgZmlsbD0iI2ZmZmZmZiIvPjxwYXRoIGQ9Ik0xMDcgMTI2bDkgLTkgOSA5IDkgLTkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI4NTVmMyIgc3Ryb2tlLXdpZHRoPSIzLjUiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg3OCA2Nikgcm90YXRlKC0xMykiPjxwYXRoIGQ9Ik0wIDBWLTQwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxMDJkNmMiIHN0cm9rZS13aWR0aD0iNiIvPjxwYXRoIGQ9Ik0wIC0zOEg1MUw0MCAtMjUgNTEgLTEzSDBaIiBmaWxsPSIjZmZjOTNjIiBzdHJva2U9IiMxMDJkNmMiIHN0cm9rZS13aWR0aD0iMyIvPjxwYXRoIGQ9Ik0xMCAtMzBIMjciIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PGVsbGlwc2UgY3g9IjAiIGN5PSItNDEiIHJ4PSI0IiByeT0iNCIgZmlsbD0iI2ZmZmZmZiIvPjwvZz48L2c+PC9zdmc+','data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxODAgMTgwIiB3aWR0aD0iMTgwIiBoZWlnaHQ9IjE4MCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiByb2xlPSJpbWciPjx0aXRsZT7sobjsl4Ugwrcg64yA6riwPC90aXRsZT48ZGVzYz7sobjsl4XtlZjqs6Ag7Iu264ukLi4uLjwvZGVzYz48ZyB0cmFuc2Zvcm09InJvdGF0ZSgtNSA5MCA5MikiPjxwYXRoIGQ9Ik0zMCAxMzNWOTRDMzAgMTkgMTUwIDE5IDE1MCA5NFYxMzNDMTUwIDE2MiAxMTEgMTY0IDExMCAxMzVDMTEwIDE2NSA3MCAxNjUgNzAgMTM1QzY5IDE2NCAzMCAxNjIgMzAgMTMzWiIgZmlsbD0iI2ZmZTY5YSIgc3Ryb2tlPSIjMTAyZDZjIiBzdHJva2Utd2lkdGg9IjQiLz48cGF0aCBmaWxsPSIjMTAyZDZjIiBvcGFjaXR5PSIuMTIiIGQ9Ik0zNSAxMjdRNTAgMTU0IDczIDEyNVE5MiAxNTEgMTExIDEyNVExMzIgMTQ5IDE0NyAxMTlRMTUxIDE2MCAxMTIgMTUzTDEwOCAxNDRRODcgMTcyIDcwIDE0M1E0NCAxNjggMzUgMTI3WiIvPjxwYXRoIGQ9Ik00MCA4NFE0NSA2MSA2NCA1NlE0OCA2OCA0NyA4NFoiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSI0Ii8+PGVsbGlwc2UgY3g9Ijc1IiBjeT0iODciIHJ4PSI4LjUiIHJ5PSIxMiIgZmlsbD0iIzEwMmQ2YyIvPjxlbGxpcHNlIGN4PSI3OCIgY3k9IjkwIiByeD0iMyIgcnk9IjMuOCIgZmlsbD0iI2ZmZmZmZiIvPjxlbGxpcHNlIGN4PSIxMDUiIGN5PSI4NyIgcng9IjguNSIgcnk9IjEyIiBmaWxsPSIjMTAyZDZjIi8+PGVsbGlwc2UgY3g9IjEwOCIgY3k9IjkwIiByeD0iMyIgcnk9IjMuOCIgZmlsbD0iI2ZmZmZmZiIvPjxwYXRoIGQ9Ik02NyAxMTIgOTAgMTIxIDExMyAxMTIgMTA4IDEyMiA5MCAxMzAgNzIgMTIyWiIgZmlsbD0iIzI4NTVmMyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjQiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg5MCA0NSkgcm90YXRlKC03KSBzY2FsZSguODkpIj48cGF0aCBkPSJNLTI4IDBIMjhWMTdRMCAyNyAtMjggMTdaIiBmaWxsPSIjMTAyZDZjIiBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iNCIvPjxwYXRoIGQ9Ik0tNTIgMCAwIC0xNiA1MiAwIDAgMTVaIiBmaWxsPSIjMjg1NWYzIiBzdHJva2U9IiMxMDJkNmMiIHN0cm9rZS13aWR0aD0iMyIvPjxwYXRoIGQ9Ik0wIDAgMzkgNlYyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZjOTNjIiBzdHJva2Utd2lkdGg9IjMiLz48cGF0aCBkPSJNMzkgMTcgNDUgMjlIMzNaIiBmaWxsPSIjZmZjOTNjIiBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iNCIvPjxlbGxpcHNlIGN4PSIwIiBjeT0iMCIgcng9IjMiIHJ5PSIzIiBmaWxsPSIjZmZmZmZmIi8+PC9nPjwvZz48L3N2Zz4=','data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxODAgMTgwIiB3aWR0aD0iMTgwIiBoZWlnaHQ9IjE4MCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiByb2xlPSJpbWciPjx0aXRsZT7qsJXsnZjsi6Qgwrcg64yA6riwPC90aXRsZT48ZGVzYz7qsJXsnZjsi6Qg6rGw66as64qUIOyWtOuWoe2VmOyngD88L2Rlc2M+PGcgdHJhbnNmb3JtPSJyb3RhdGUoLTQgOTAgOTIpIj48cGF0aCBkPSJNMzAgMTMzVjk0QzMwIDE5IDE1MCAxOSAxNTAgOTRWMTMzQzE1MCAxNjIgMTExIDE2NCAxMTAgMTM1QzExMCAxNjUgNzAgMTY1IDcwIDEzNUM2OSAxNjQgMzAgMTYyIDMwIDEzM1oiIGZpbGw9IiNhNWYyZTQiIHN0cm9rZT0iIzEwMmQ2YyIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHBhdGggZmlsbD0iIzEwMmQ2YyIgb3BhY2l0eT0iLjEyIiBkPSJNMzUgMTI3UTUwIDE1NCA3MyAxMjVROTIgMTUxIDExMSAxMjVRMTMyIDE0OSAxNDcgMTE5UTE1MSAxNjAgMTEyIDE1M0wxMDggMTQ0UTg3IDE3MiA3MCAxNDNRNDQgMTY4IDM1IDEyN1oiLz48cGF0aCBkPSJNNDAgODRRNDUgNjEgNjQgNTZRNDggNjggNDcgODRaIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iNCIvPjxlbGxpcHNlIGN4PSI3NSIgY3k9Ijg3IiByeD0iOC41IiByeT0iMTIiIGZpbGw9IiMxMDJkNmMiLz48ZWxsaXBzZSBjeD0iNzIiIGN5PSI5MCIgcng9IjMiIHJ5PSIzLjgiIGZpbGw9IiNmZmZmZmYiLz48ZWxsaXBzZSBjeD0iMTA1IiBjeT0iODciIHJ4PSI4LjUiIHJ5PSIxMiIgZmlsbD0iIzEwMmQ2YyIvPjxlbGxpcHNlIGN4PSIxMDIiIGN5PSI5MCIgcng9IjMiIHJ5PSIzLjgiIGZpbGw9IiNmZmZmZmYiLz48cGF0aCBkPSJNNDYgMTI3cTE3IC0xNiAzNyAtN3Q0OCAtNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjg1NWYzIiBzdHJva2Utd2lkdGg9IjMuNSIgc3Ryb2tlLWRhc2hhcnJheT0iMyA3Ii8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoOTAgNDUpIHJvdGF0ZSgtNykiPjxwYXRoIGQ9Ik0wIDE4Qy00IDEyIC0yMSAtMyAtMjEgLTE0QTIxIDIxIDAgMSAxIDIxIC0xNFEyMSAtMyAwIDE4WiIgZmlsbD0iI2ZmYzkzYyIgc3Ryb2tlPSIjMTAyZDZjIiBzdHJva2Utd2lkdGg9IjMuNSIvPjxlbGxpcHNlIGN4PSIwIiBjeT0iLTE0IiByeD0iOSIgcnk9IjkiIGZpbGw9IiMyODU1ZjMiLz48ZWxsaXBzZSBjeD0iLTMiIGN5PSItMTciIHJ4PSIyIiByeT0iMiIgZmlsbD0iI2ZmZmZmZiIvPjwvZz48L2c+PC9zdmc+']
+const opening = make('section', 'case open', main), stack = make('div', 'stack', opening)
+cases.forEach((one, i) => {
+  const say = make('div', i === cases.length - 1 ? 'say grad' : 'say', stack)
+  say.style.setProperty('--d', 80 + i * 380)
+  const ghost = make('img', 'ghost', say)
+  ghost.src = ghosts[i]
+  ghost.alt = ''
+  const who = make('p', 'who', say)
+  make('b', '', who, one.kind)
+  who.append(' ' + one.who.split(' · ')[0])
+  lines(make('p', 'worry', say), one.worry)
+})
+make('p', 'note', stack, '모두 가상 학생이에요. 화면은 실제 앱의 일부를 크게 보여 줍니다. 올리는 학생이 만든 도구이고, 학교 공식 서비스가 아니에요.')
+const sections = cases.map((one, i) => {
+  const section = make('section', i === cases.length - 1 ? 'case grad' : 'case', main)
+  const talk = make('div', 'talk', section), say = make('div', 'say', talk)
+  const who = make('p', 'who', say)
+  make('b', '', who, one.kind)
+  who.append(one.who)
+  lines(make('p', 'worry', say), one.worry)
+  const reply = make('div', '', make('div', 'reply', talk))
+  make('p', 'by', reply, '올리로 확인한 답')
+  lines(make('h2', '', reply), one.answer)
+  const figure = make('figure', '', section)
+  const shots = ['before', 'after'].map(kind => {
+    const holder = make('div', 'shot ' + kind, figure), frame = make('div', 'frame', holder), img = make('img', '', frame)
+    img.alt = one.alt[kind === 'before' ? 0 : 1]
+    return { frame, img, kind }
+  })
+  return { section, shots, talk, reply }
+})
+/** 창 모양에 맞는 화면 그림을 건다. 앞뒤 학생 것만 받는다. */
+function load(index) {
+  const wide = narrow.matches ? 'narrow' : 'wide'
+  return Promise.all(sections.map(({ shots }, i) => {
+    if (Math.abs(i - index) > 1) return
+    return Promise.all(shots.map(({ frame, img, kind }) => {
+      const [src, width, height, mark] = art[cases[i].id + '_' + kind + '_' + wide]
+      if (img.dataset.wide === wide) return
+      img.dataset.wide = wide
+      img.src = new URL(src, parent.document.baseURI).href
+      frame.style.setProperty('--ratio', width / height)
+      frame.style.setProperty('--full', width / 2 * grow(wide) + 'px')
+      frame.querySelector('.mark')?.remove()
+      if (mark) Object.assign(make('i', 'mark', frame).style, { left: mark[0] / width * 100 + '%', top: mark[1] / height * 100 + '%', width: mark[2] / width * 100 + '%', height: mark[3] / height * 100 + '%' })
+      return img.decode().catch(() => {})
+    }))
+  }))
+}
+// 화면은 두 배 크기로 찍었다. 글자가 흐려지지 않는 만큼만 키운다.
+const grow = wide => wide === 'wide' ? 1.34 : 1.16
+/** 화면이 차지할 높이를 정한다. 전후 그림이 모두 온전히 들어가고, 남는 높이는 글과 함께 가운데로 모인다. */
+function fit() {
+  const mob = narrow.matches, wide = mob ? 'narrow' : 'wide'
+  sections.forEach(({ section, talk, reply }, i) => {
+    const figure = section.querySelector('figure')
+    const across = mob ? section.clientWidth - 36 : figure.clientWidth
+    // 휴대폰에서 대답 칸은 접혀 있어도 펼친 높이를 빼 둔다. 그래야 답이 나올 때 화면 크기가 바뀌지 않는다.
+    const room = mob ? section.clientHeight - 92 - talk.firstElementChild.offsetHeight - reply.scrollHeight - 26 : section.clientHeight - 64
+    const tall = Math.max(...['before', 'after'].map(kind => {
+      const [, width, height] = art[cases[i].id + '_' + kind + '_' + wide]
+      return Math.min(across, width / 2 * grow(wide)) * height / width
+    }))
+    figure.style.setProperty('--tall', Math.min(tall, room) + 'px')
+  })
+}
+/** 넓은 화면에서는 다음 단추가 대답 바로 아래에 선다. */
+function seat() {
+  if (phase === FINAL) return
+  if (narrow.matches) { next.style.top = next.style.left = ''; return }
+  if (phase === 0) {
+    next.style.left = stack.offsetLeft + 'px'
+    next.style.top = Math.min(opening.offsetTop + stack.offsetTop + stack.offsetHeight + 24, innerHeight - 66) + 'px'
+    return
+  }
+  const { section, talk } = sections[who_(phase)]
+  next.style.left = talk.offsetLeft + 'px'
+  next.style.top = Math.min(section.offsetTop + talk.offsetTop + talk.offsetHeight + 32, innerHeight - 74) + 'px'
+}
+
+// 마지막 장면의 판. 좌표는 판 위의 값이다.
+let board
+function layout() {
+  const mob = narrow.matches
+  const k = mob ? Math.min(innerWidth / 390, innerHeight / 720) : Math.min(innerWidth / 1310, innerHeight / 850)
+  const w = innerWidth / k, h = innerHeight / k, mid = w / 2
+  document.body.style.setProperty('--k', k)
+  Object.assign(last.style, { width: w + 'px', height: h + 'px' })
+  if (board) board.remove()
+  board = make('div', '', null)
+  last.prepend(board)
+  const place = (el, x, y, wide, tall) => Object.assign(el.style, { left: x + 'px', top: y + 'px', width: wide + 'px', ...(tall && { height: tall + 'px' }) })
+  const name = (key, x, y, wide, size, delay, quiet) => {
+    const el = make('p', quiet ? 'name quiet' : 'name', board, labels[key])
+    place(el, x, y - size * .7, wide)
+    el.style.fontSize = size + 'px'
+    el.style.setProperty('--d', delay)
+  }
+  const piece = (key, x, y, wide, tall, size, pad, delay) => {
+    const el = make('div', 'piece', board)
+    place(el, x, y, wide, tall)
+    el.style.padding = '0 ' + pad + 'px'
+    el.style.setProperty('--d', delay)
+    if (key === 'lunch') el.style.background = '#eff6ff'
+    const img = make('img', '', el)
+    img.alt = ''
+    if (loadPieces) img.src = new URL(pieces[key], parent.document.baseURI).href
+    name(key, x, y + tall + size * 1.25, wide, size, delay)
+  }
+  if (mob) {
+    const wide = Math.min(330, w - 60), tall = wide * .677, y = (h - 85 - tall - 78) / 2
+    piece('wish', mid - wide / 2, y, wide, tall, 17, 0, 160)
+    ;['course', 'term', 'walk', 'lunch'].forEach((key, i) => name(key, mid + (i - 2) * wide / 4, y + tall + 70, wide / 4, 15, 300 + i * 60, true))
+  } else {
+    const wide = 270, big = 480, gap = 56, top = 202, low = 264, label = 32, row = 22, y = (h - 54 - top - low - 2 * label - row) / 2
+    ;[[-1, ['course', 'term']], [1, ['walk', 'lunch']]].forEach(([side, [a, b]], i) => {
+      const x = mid + side * (big / 2 + gap + wide / 2) - wide / 2
+      piece(a, x, y, wide, top, 17, 8, 260 + i * 80)
+      piece(b, x, y + top + label + row, wide, low, 17, 8, 340 + i * 80)
+    })
+    const tall = big * .677
+    piece('wish', mid - big / 2, y + (top + low + 2 * label + row - tall - label) / 2, big, tall, 21, 0, 160)
+  }
+  if (h > (mob ? 715 : 820)) {
+    const how = make('p', '', board, sample ? '어떻게 시작할까요?' : '올리와 캠퍼스로')
+    how.id = 'how'
+    const size = mob ? 16 : 22
+    how.style.fontSize = size + 'px'
+    place(how, 0, h - (sample ? mob ? 119 : 125 : mob ? 133 : 143) - size * .7, w)
+  }
+  const a = mob ? 172 : 250, g = mob ? 14 : 16, b = mob ? 64 : 74
+  place($('ask'), mid - a - g / 2, h - (mob ? 92 : 100), a, b)
+  place($('mine'), mid + g / 2, h - (mob ? 92 : 100), a, b)
+  place($('who'), 0, 0, w, h)
+  place($('play'), mid - (mob ? 93 : 123), h - (mob ? 99 : 112), mob ? 186 : 246, mob ? 57 : 66)
+  for (const el of document.querySelectorAll('.start b')) el.style.fontSize = (mob ? 16 : 21) + 'px'
+  for (const el of document.querySelectorAll('.start small')) el.style.fontSize = (mob ? 13 : 15.5) + 'px'
+  $('play').firstElementChild.style.fontSize = (mob ? 23 : 29) + 'px'
+}
+let loadPieces = false
+
+// The public story is watched in order: a scene opens the next one only after it has arrived.
+let seen = 0, phase = 0, playing = 0, ready = false, cue
+const allowed = i => sample ? Math.min(i, seen + 1) : i
+const tell = message => parent.postMessage('olli:' + message, parent.location.origin)
+
+function show() {
+  const final = phase === FINAL, start = phase === 0, index = who_(phase), answered = !start && phase % 2 === 0
+  opening.classList.toggle('on', start)
+  opening.classList.toggle('past', !start)
+  sections.forEach(({ section }, i) => {
+    section.classList.toggle('on', !final && !start && i === index)
+    section.classList.toggle('past', final || i < index)
+    section.classList.toggle('answer', i < index || final || (i === index && answered))
+  })
+  last.classList.toggle('on', final)
+  nav.querySelectorAll('.step').forEach((step, i) => step.classList.toggle('on', i === (start ? 0 : final ? cases.length + 1 : index + 1)))
+  segs.forEach((el, i) => {
+    el.classList.toggle('done', i < phase)
+    if (i === phase) el.setAttribute('aria-current', 'step'); else el.removeAttribute('aria-current')
+    if (allowed(i) !== i) el.setAttribute('aria-disabled', 'true'); else el.removeAttribute('aria-disabled')
+  })
+  if (!final) $('who').hidden = true
+  $('ask').hidden = $('mine').hidden = !(final && sample)
+  $('play').hidden = !(final && !sample)
+  next.hidden = final
+  if (!final) {
+    const label = start ? '한 명씩 보기' : !answered ? '답 보기' : index === cases.length - 1 ? '시작하기' : '다음 학생'
+    next.firstElementChild.textContent = label
+    next.setAttribute('aria-label', label)
+  }
+  const target = final ? $(sample ? 'mine' : 'play') : next
+  if (cue !== target) {
+    cue?.removeAttribute('data-cue')
+    cue = target
+    cue.dataset.cue = 'true'
+  }
+  seat()
+  const one = cases[index]
+  $('spoken').textContent = final ? '어떻게 시작할까요?' : start ? '네 학생의 걱정 · ' + cases.map(c => c.kind + ' · ' + c.worry).join(' ') : answered ? one.kind + ', 올리로 확인한 답 · ' + one.answer : one.kind + ' 걱정 · ' + one.who + ' · ' + one.worry
+}
+function go(i) {
+  i = allowed(Math.max(0, Math.min(FINAL, i)))
+  if (!ready || i === phase) return
+  if (i > 0 && phase === 0) tell('warm')
+  const jump = Math.abs(i - phase) > 1
+  phase = i
+  seen = Math.max(seen, i)
+  load(who_(Math.min(i, FINAL - 1)))
+  if (i >= FINAL - 2 && !loadPieces) { loadPieces = true; layout() }
+  show()
+  clearTimeout(playing)
+  // 움직이는 동안의 손짓은 버린다. 한 번에 한 장면이다.
+  playing = reduce.matches || jump ? 0 : setTimeout(() => playing = 0, (i % 2 ? 800 : 900) * motionScale)
+  if (i === FINAL) tell('hand')
+}
+const step = dir => { if (!playing) go(phase + dir) }
+
+let departing = false
+function enterApp(way = 'enter') {
+  if (departing) return
+  departing = true
+  tell(way)
+}
+$('play').onclick = () => enterApp()
+// 네 학생의 걱정하던 상태를 그대로 연다(lib/tryStudents.ts). 고르는 것은 마지막 장면에서만 한다.
+const TRY = ['freshman', 'returning', 'studying', 'finishing']
+const choices = cases.map((one, i) => {
+  const button = document.createElement('button')
+  button.type = 'button'
+  make('b', '', button, one.kind + (i ? '' : ' · 2026년 2월'))
+  make('span', '', button, one.worry)
+  button.onclick = () => enterApp('try-' + TRY[i])
+  button.onpointerenter = () => tell('warm')
+  $('who').insertBefore(button, $('back'))
+  return button
+})
+function choosing(open) {
+  $('who').hidden = !open
+  cue?.removeAttribute('data-cue')
+  cue = open ? choices[0] : $('mine')
+  cue.dataset.cue = 'true'
+  ;(open ? choices[0] : $('ask')).focus({ preventScroll: true })
+}
+$('ask').onclick = () => { tell('warm'); choosing(true) }
+$('back').onclick = () => choosing(false)
+$('mine').onclick = () => enterApp()
+for (const id of ['ask', 'mine']) $(id).onpointerenter = () => tell('warm')
+$('home').onclick = () => go(0)
+next.onclick = () => step(1)
+
+let lastWheel = -1000, wheelSum = 0, touch = null, lockedWheel = false
+addEventListener('wheel', e => {
+  if (e.ctrlKey || e.metaKey) return
+  e.preventDefault()
+  if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) return
+  const t = e.timeStamp
+  if (t - lastWheel > 440) { lockedWheel = false; wheelSum = 0 }
+  lastWheel = t
+  // A stream starting during playback is spent, even when its inertial tail
+  // continues past the last frame. Only a quiet gap starts a new gesture.
+  if (playing) lockedWheel = true
+  if (lockedWheel) return
+  wheelSum += e.deltaY * (e.deltaMode ? 16 : 1)
+  if (Math.abs(wheelSum) >= 7) { lockedWheel = true; step(Math.sign(wheelSum)) }
+}, { passive: false })
+addEventListener('touchstart', e => { touch = !playing && e.touches.length === 1 ? e.touches[0] : null }, { passive: true })
+addEventListener('touchmove', e => { if (e.touches.length > 1) touch = null }, { passive: true })
+addEventListener('touchcancel', () => touch = null)
+addEventListener('touchend', e => {
+  if (!touch) return
+  const end = e.changedTouches[0], dy = touch.clientY - end.clientY, dx = touch.clientX - end.clientX
+  touch = null
+  const far = Math.abs(dy) > Math.abs(dx) ? dy : dx
+  if (Math.abs(far) > 24) {
+    if (e.cancelable) e.preventDefault()
+    step(Math.sign(far))
+  }
+}, { passive: false })
+onkeydown = e => {
+  if (e.key === 'Escape' && !$('who').hidden) { choosing(false); return }
+  if (e.key === 'Escape') { if (!sample) enterApp('skip'); else if (phase === FINAL) enterApp(); return }
+  if (e.key === 'Enter' && (e.target === document.body || e.target.hidden || (phase === FINAL && e.target === segs[FINAL]))) { e.preventDefault(); if (!e.repeat) cue?.click(); return }
+  if (e.altKey || e.ctrlKey || e.metaKey) return
+  if (e.key === ' ' && e.target.matches('#who button:focus-visible,#play:focus-visible,#ask:focus-visible,#mine:focus-visible')) return
+  if (['ArrowDown', 'PageDown', 'ArrowRight', 'ArrowUp', 'PageUp', 'ArrowLeft', 'End', 'Home', ' '].includes(e.key)) {
+    e.preventDefault()
+    if (e.repeat) return
+    if (e.key === 'End') { if (!sample || !playing) go(FINAL) } else if (e.key === 'Home') go(0); else step(/Up|Left/.test(e.key) || e.shiftKey ? -1 : 1)
+  }
+}
+onresize = () => { layout(); fit(); seat(); load(who_(Math.min(phase, FINAL - 1))) }
+
+layout()
+Promise.all([document.fonts.load('400 16px Plan', '올'), document.fonts.load('800 26px Plan', '올'), load(0), document.querySelector('#home img').decode().catch(() => {})]).then(() => {
+  ready = true
+  fit()
+  show()
+  tell('ready')
+  window.rendered = true
+})
+<\/script></body></html>
+`,q=""+new URL("PretendardVariable-CJuje-Rk.woff2",import.meta.url).href,$=""+new URL("plan-landing-A0RzcEvL.woff2",import.meta.url).href,K="U+20-7e, U+a7, U+a9, U+b0, U+b7, U+d7, U+e9, U+f7, U+2013-2014, U+2018-2019, U+2022, U+2024, U+2026-2027, U+203b, U+2160-2163, U+2192-2193, U+2197, U+21ba-21bb, U+2212, U+2248, U+22ef, U+2318, U+2460-2466, U+24c7, U+25a0-25a1, U+25cb, U+25cf, U+2605, U+26a0, U+2713, U+300c-300d, U+3131, U+3147, U+314e, U+318d, U+ac00-ac01, U+ac04, U+ac08, U+ac12, U+ac15, U+ac19, U+ac1c, U+ac70-ac71, U+ac74, U+ac80, U+ac83, U+ac8c, U+acb0, U+acbd, U+acc4, U+ace0, U+ace8, U+acf1, U+acf3, U+acf5, U+acfc, U+ad1c, U+ad50, U+ad6c-ad6d, U+adf8, U+adfc, U+ae00, U+ae09, U+ae30, U+ae34, U+ae4c, U+ae50, U+aed8, U+af2d, U+b00c, U+b098, U+b0a8, U+b0b4, U+b0b8, U+b113, U+b123-b124, U+b144, U+b178, U+b192-b193, U+b204, U+b294, U+b298, U+b2a5, U+b2c8, U+b2e4, U+b2e8, U+b2f4-b2f5, U+b300, U+b354, U+b358, U+b369, U+b36e, U+b370, U+b3c4, U+b3d9, U+b3fc, U+b41c, U+b450, U+b454, U+b458, U+b4a4, U+b4dc, U+b4e0, U+b4e4, U+b54c, U+b5a0, U+b5bb, U+b611, U+b72c, U+b73b, U+b77c, U+b791, U+b798, U+b7ec, U+b824-b825, U+b839, U+b840, U+b85c, U+b860, U+b974, U+b978, U+b97c, U+b9ac, U+b9b0, U+b9bc, U+b9c8-b9c9, U+b9cc, U+b9d0, U+b9de, U+b9f5, U+ba38, U+ba3c, U+ba48, U+ba74, U+ba85, U+baa8-baa9, U+babb, U+bb3c, U+bb50, U+bb58, U+bc00, U+bc14, U+bc1b, U+bc30, U+bc84, U+bc88, U+bcf4-bcf5, U+bcfc, U+bd10, U+bd80, U+bd88, U+bd99, U+be44, U+be60, U+be7c, U+c0ac, U+c0c1, U+c0c9, U+c0dd, U+c11c, U+c120, U+c124, U+c12f, U+c18c, U+c190, U+c218, U+c22b, U+c2a4, U+c2b5, U+c2dc-c2dd, U+c2e0, U+c2e4, U+c313, U+c4f4, U+c529, U+c544, U+c548, U+c54a, U+c55e, U+c571, U+c57c, U+c591, U+c5b4, U+c5c5-c5c6, U+c5c8, U+c5d0, U+c5ec-c5ed, U+c5f0, U+c5f4, U+c601, U+c606, U+c608, U+c628, U+c62c, U+c640, U+c65c, U+c678, U+c694, U+c6a9, U+c6b0, U+c6b4, U+c6c0, U+c6cc, U+c6d0, U+c6d4, U+c704, U+c720-c721, U+c73c, U+c740, U+c744, U+c74c, U+c751, U+c758, U+c774, U+c778, U+c77c, U+c784-c785, U+c788, U+c790-c791, U+c7a0-c7a1, U+c7a5, U+c7ac, U+c800, U+c804, U+c810-c811, U+c815, U+c81c, U+c870-c871, U+c878, U+c88c, U+c904, U+c90d, U+c9c0-c9c1, U+c9c4, U+c9d3, U+cc0d, U+cc28, U+cc2e, U+cc3c-cc3e, U+cc44, U+ccab, U+ccad, U+ccb4, U+cd08, U+cd94, U+cd98, U+cdb0, U+ce5c, U+ce78, U+cea0, U+d06c, U+d07c, U+d0a4, U+d0dc-d0dd, U+d130, U+d14c, U+d15c, U+d2c0, U+d310, U+d37c, U+d3bc, U+d3f0, U+d45c, U+d558-d559, U+d55c, U+d560, U+d568, U+d574-d575, U+d588, U+d5a5, U+d600, U+d654-d655, U+d68d, U+d6c4, U+d734, U+d750, U+d770, U+d788, U+ff08-ff09, U+ff0b-ff0d, U+ff1a-ff1b, U+ff5e",j=(i,t)=>"@font-face{font-family:Plan;src:url("+new URL(i,document.baseURI).href+") format('woff2');font-weight:100 900;font-display:swap;unicode-range:"+t+"}",ee=j(q,"U+ac00-d7a3")+j($,K);function ne(){var t;const i=document.querySelector(".workspace-tabs");i&&i.getBoundingClientRect().top<0&&((t=document.querySelector(".studio-workspace"))==null||t.scrollTo({top:0,behavior:"instant"}),window.scrollTo({top:0,behavior:"instant"}))}function te(i,t,s){const f=i.contentWindow;let p=0,r=!1;const m=()=>{r||(r=!0,cancelAnimationFrame(p),s())},g=e=>{e.preventDefault(),e.stopImmediatePropagation(),t=!0,document.querySelector("#planner-main")&&m()},c=new AbortController,I={capture:!0,signal:c.signal};window.addEventListener("keydown",g,I),f.addEventListener("keydown",g,I),window.addEventListener("click",g,I),window.addEventListener("wheel",e=>e.preventDefault(),{passive:!1,signal:c.signal});function a(){if(ne(),t){m();return}const e=i.animate([{opacity:1},{opacity:0}],{duration:400,easing:"ease-in-out",fill:"forwards"});e.startTime=performance.now(),e.finished.then(m,m)}const w=()=>{const e=document.querySelector("#planner-main");return!e||!t&&!!e.querySelector(".shell-loading")},l=performance.now();let o=l;function n(){const e=performance.now();w()&&(o=e),e-l<2e3&&(o===e||!t&&e-o<100)?p=requestAnimationFrame(n):a()}return n(),()=>{r=!0,c.abort(),cancelAnimationFrame(p)}}const ie=Object.fromEntries(Object.entries(Object.assign({"./hand/course.webp":Z,"./hand/lunch.webp":A,"./hand/term.webp":D,"./hand/walk.webp":z,"./hand/wish.webp":T,"./story/s1_after_narrow.webp":S,"./story/s1_after_wide.webp":P,"./story/s1_before_narrow.webp":E,"./story/s1_before_wide.webp":R,"./story/s2_after_narrow.webp":C,"./story/s2_after_wide.webp":L,"./story/s2_before_narrow.webp":G,"./story/s2_before_wide.webp":H,"./story/s3_after_narrow.webp":Y,"./story/s3_after_wide.webp":B,"./story/s3_before_narrow.webp":O,"./story/s3_before_wide.webp":W,"./story/s4_after_narrow.webp":J,"./story/s4_after_wide.webp":Q,"./story/s4_before_narrow.webp":X,"./story/s4_before_wide.webp":F})).map(([i,t])=>[i.slice(i.lastIndexOf("/")+1,-5),t])),ae=V.replace(/@font-face\{[^}]*__PLAN_FONT__[^}]*\}/,()=>ee).replace(/__SHOT_(\w+?)__/g,(i,t)=>new URL(ie[t],document.baseURI).href);function ce({enter:i,warm:t,ready:s=!0,failed:f=!1,approaching:p}){const r=d.useRef(null),[m,g]=d.useState(!1),[c,I]=d.useState(!1),[a,w]=d.useState(),l=a==="audit"||a!=null&&a.startsWith("try-")?a:void 0,o=d.useRef({enter:i,warm:t,approaching:p});return o.current={enter:i,warm:t,approaching:p},k("gateHand",c?"true":void 0),k("gateEnter",String(!!a&&s)),d.useLayoutEffect(()=>{function n(e){var y,x,h,M,U,_,v;if(e.source!==((y=r.current)==null?void 0:y.contentWindow)||e.origin!==location.origin)return;e.data==="olli:ready"&&(g(!0),(x=r.current)==null||x.focus()),e.data==="olli:warm"&&((M=(h=o.current).warm)==null||M.call(h)),e.data==="olli:hand"&&I(!0);const u=(U=/^olli:(enter|skip|audit|try-[a-z]+)$/.exec(String(e.data)))==null?void 0:U[1];u&&((v=(_=o.current).warm)==null||v.call(_),w(u==="enter"?"play":u))}return window.addEventListener("message",n),()=>window.removeEventListener("message",n)},[]),d.useLayoutEffect(()=>{var n,e;s&&(c||a)&&((e=(n=o.current).approaching)==null||e.call(n,l))},[s,c,a,l]),d.useLayoutEffect(()=>{if(!(!s||!a||!r.current))return te(r.current,a==="skip",()=>{if(l){o.current.enter(l);return}const n=document.querySelector(".ob-panel[data-state=open]");n==null||n.setAttribute("data-from-hand",""),o.current.enter(),requestAnimationFrame(()=>requestAnimationFrame(()=>{var e;return(e=(n==null?void 0:n.querySelector("[data-open-focus]"))??(n==null?void 0:n.querySelector("h2")))==null?void 0:e.focus({preventScroll:!0})}))})},[a,s,l]),b.jsxs("div",{className:"olli-gate","data-enter":!!a&&s,"data-hand":c||void 0,"data-radix-aria-hidden-exclude":"",children:[!m&&b.jsx("div",{className:"olli-loading",role:"status",children:"올리 · 입학부터 졸업까지"}),b.jsx(N,{}),b.jsx("iframe",{title:"올리 · 입학부터 졸업까지",srcDoc:ae,"data-sample":!0,ref:r}),f&&b.jsx("button",{onClick:()=>location.reload(),children:"홈 다시 열기"})]})}export{ce as Gate};
