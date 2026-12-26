@@ -1,1 +1,0 @@
-import{j as e}from"./react-BR83dhEY.js";import{B as s,aE as a}from"./PlannerApp-BOyzIXo5.js";function u({code:o,name:t,course:r}){return e.jsx(s,{type:"button",variant:"outline",size:"sm","aria-label":t+" 학기에 담기",onClick:()=>a(o,void 0,r),children:"학기에 담기"})}export{u as C};
