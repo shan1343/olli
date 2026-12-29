@@ -40,13 +40,13 @@ THE SOFTWARE.
       // Which screen opens first: the same choice as firstDemoVisit() in owl/visit.ts. It only picks the frame shown
       // while loading and the files to fetch early, so a wrong guess costs a download and nothing else.
       (function () {
-        const files = {"landing":["assets/index-BO2Xp_7w.js","assets/react-BR83dhEY.js","assets/index-C5IKgCPZ.css","assets/Gate-C3mzftJE.js","assets/usePageState-B-d6Bfcz.js","assets/KakaoNotice-B1sgl9GE.js","assets/KakaoNotice-D1kGPPRS.css","assets/plan-landing-A0RzcEvL.woff2"],"plan":["assets/index-BO2Xp_7w.js","assets/react-BR83dhEY.js","assets/index-C5IKgCPZ.css","assets/PlannerApp-DRPk_Pg4.js","assets/crsHistory-Bp5Xi0Ul.js","assets/KakaoNotice-B1sgl9GE.js","assets/KakaoNotice-D1kGPPRS.css","assets/motion-D5HdG3R-.js","assets/drag-CRJq8Y_3.js","assets/PlannerApp-C3nqSRqw.css"],"next":["assets/PlannerApp-DRPk_Pg4.js","assets/crsHistory-Bp5Xi0Ul.js","assets/motion-D5HdG3R-.js","assets/drag-CRJq8Y_3.js","assets/PlannerApp-C3nqSRqw.css","assets/SnuTools-BBcxdPPy.js","assets/SnuAdvancedSearchModal-DEaLwvSu.js","assets/file-up-Czo3THoL.js","assets/tabs-DhpgoVvn.js","assets/OnboardingModal-BN5ZhOAi.js","assets/onboarding-Bz32dz9h.js","assets/arrow-left-right-CN5TPDGQ.js","assets/onboarding-D21fxAMK.css","assets/chevron-left-CTLbY6Vt.js","assets/plan-app-DmwUhftF.woff2"]}
+        const files = {"landing":["assets/index-Bys21bve.js","assets/react-BR83dhEY.js","assets/index-C5IKgCPZ.css","assets/Gate-DJVi7Kll.js","assets/usePageState-B-d6Bfcz.js","assets/KakaoNotice-B1sgl9GE.js","assets/KakaoNotice-D1kGPPRS.css","assets/plan-landing-A0RzcEvL.woff2"],"plan":["assets/index-Bys21bve.js","assets/react-BR83dhEY.js","assets/index-C5IKgCPZ.css","assets/PlannerApp-Bh4Jc5PW.js","assets/crsHistory-Cn4Ztpy8.js","assets/KakaoNotice-B1sgl9GE.js","assets/KakaoNotice-D1kGPPRS.css","assets/motion-D5HdG3R-.js","assets/drag-CRJq8Y_3.js","assets/PlannerApp-C3nqSRqw.css"],"next":["assets/PlannerApp-Bh4Jc5PW.js","assets/crsHistory-Cn4Ztpy8.js","assets/motion-D5HdG3R-.js","assets/drag-CRJq8Y_3.js","assets/PlannerApp-C3nqSRqw.css","assets/SnuTools-BWcbh1So.js","assets/SnuAdvancedSearchModal-ChauEOnF.js","assets/file-up-Czo3THoL.js","assets/tabs-Cn_vuORI.js","assets/OnboardingModal-DLXfNz6r.js","assets/onboarding-BXnOCLo4.js","assets/arrow-left-right-CN5TPDGQ.js","assets/onboarding-D21fxAMK.css","assets/chevron-left-CTLbY6Vt.js","assets/plan-app-DmwUhftF.woff2"]}
         const query = new URLSearchParams(location.search), entry = query.get('entry')
         let seen = false
         for (const store of ['localStorage', 'sessionStorage']) {
           try { seen = seen || window[store].getItem('graduation.v34.entry') === 'seen' } catch {}
         }
-        const first = '1' === '1' && !/^[abc]$/.test(query.get('home') || '') && !location.hash &&
+        const first = '1' === '1' && query.get('see') !== '130' && !/^[abc]$/.test(query.get('home') || '') && !location.hash &&
           entry !== 'skip' && entry !== 'map' && (entry === 'first' || !seen)
         document.documentElement.dataset.boot = first ? 'landing' : 'plan'
         function fetchFiles(list, later) {
@@ -94,7 +94,7 @@ THE SOFTWARE.
       [data-boot=landing] #boot .b-landing { display: block }
       #boot:has(~ div .planner-loading button) { display: none }
     </style>
-    <script type="module" crossorigin src="./assets/index-BO2Xp_7w.js"></script>
+    <script type="module" crossorigin src="./assets/index-Bys21bve.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/react-BR83dhEY.js">
     <link rel="stylesheet" crossorigin href="./assets/index-C5IKgCPZ.css">
   </head>
