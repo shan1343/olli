@@ -1,0 +1,8 @@
+{
+  "name": "olli",
+  "interface": { "displayName": "올리" },
+  "plugins": [
+    { "name": "olli", "source": { "source": "local", "path": "./plugins/olli" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" }, "category": "Education" }
+  ]
+}

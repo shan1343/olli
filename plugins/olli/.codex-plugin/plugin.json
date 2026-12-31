@@ -1,0 +1,28 @@
+{
+  "name": "olli",
+  "version": "0.2.0",
+  "description": "서울대 학과·학번별 졸업요건을 올리의 계산기로 계산해, 무엇이 왜 모자란지 근거와 함께 알려 줍니다.",
+  "homepage": "https://shan1343.github.io/olli/",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "올리 · 졸업계획 도우미",
+    "shortDescription": "이대로 졸업할 수 있는지, 무엇이 모자란지",
+    "longDescription": "들은 과목과 들을 과목을 붙여 넣으면 학과·학번의 규정으로 계산해, 모자란 것과 다음에 할 일을 알려 줍니다. 과목을 더하거나 빼거나 미루면 어떻게 달라지는지도 견줘 줍니다. 학생이 만든 비공식 도구라 마지막 확인은 학과에서 합니다.",
+    "category": "Education",
+    "capabilities": [
+      "Read"
+    ],
+    "websiteURL": "https://shan1343.github.io/olli/",
+    "defaultPrompt": [
+      "예시 학생으로 보여 줘. 130학점인데 왜 졸업이 안 돼?",
+      "내 이수 내역을 붙여 넣을게. 모자란 것부터 알려 줘.",
+      "이 과목을 다음 학기로 미뤄도 졸업할 수 있어?"
+    ]
+  },
+  "keywords": [
+    "졸업요건",
+    "수강 계획",
+    "학점",
+    "서울대"
+  ]
+}
