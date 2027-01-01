@@ -2,6 +2,7 @@
 <html lang="ko">
   <head>
     <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' data: blob:; worker-src 'self' blob:; frame-src 'self' blob:; base-uri 'none'; form-action 'none'" />
     <!-- driver.js 1.3.6
 The MIT License
 
@@ -29,8 +30,6 @@ THE SOFTWARE.
     <meta name="color-scheme" content="light dark" />
     <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCIgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI+PHRpdGxlPuyYrOumrCDCtyDrgqDqsK/sp5M8L3RpdGxlPjxzdHlsZT5AbWVkaWEocHJlZmVycy1jb2xvci1zY2hlbWU6ZGFyayl7LmRheXtkaXNwbGF5Om5vbmV9Lm5pZ2h0e2Rpc3BsYXk6aW5saW5lfX08L3N0eWxlPjxnIGNsYXNzPSJkYXkiPjxwYXRoIGZpbGw9IiNmZmM5M2MiIHN0cm9rZT0iIzEwMmQ2YyIgc3Ryb2tlLXdpZHRoPSIyLjMiIGQ9Ik0xMyAyNCAyIDE2UTAgMzEgMTQgMzZNMzUgMjQgNDYgMTZRNDggMzEgMzQgMzYiLz48cGF0aCBmaWxsPSIjZmZjOTNjIiBzdHJva2U9IiMxMDJkNmMiIHN0cm9rZS13aWR0aD0iMi41IiBkPSJNOSAyNVE5IDEyIDI0IDEyVDM5IDI1VjMxUTM5IDQ0IDI0IDQ0VDkgMzFaIi8+PHBhdGggZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjAiIGQ9Ik0xMSAyNlExMSAxNiAyNCAyMVEzNyAxNiAzNyAyNkMzNyAzOCAxMSAzOCAxMSAyNloiLz48Y2lyY2xlIGZpbGw9IiMxMDJkNmMiIGN4PSIxOCIgY3k9IjI1LjUiIHI9IjMuOCIvPjxjaXJjbGUgZmlsbD0iIzEwMmQ2YyIgY3g9IjMwIiBjeT0iMjUuNSIgcj0iMy44Ii8+PHBhdGggZmlsbD0iIzEwMmQ2YyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjAiIGQ9Ik0yMSAzMCAyNCAyNyAyNyAzMCAyNCAzNFoiLz48cGF0aCBmaWxsPSIjMjg1NWYzIiBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iMCIgZD0iTTExIDM0UTI0IDM5IDM3IDM0TDM0IDQxUTI0IDQ2IDE0IDQxWiIvPjxwYXRoIGZpbGw9IiMyODU1ZjMiIHN0cm9rZT0iIzEwMmQ2YyIgc3Ryb2tlLXdpZHRoPSIyLjYiIGQ9Ik0zIDEwIDIzIDIgNDUgOCAyNSAxNloiLz48L2c+PGcgY2xhc3M9Im5pZ2h0IiBkaXNwbGF5PSJub25lIj48cGF0aCBmaWxsPSIjZmZjOTNjIiBzdHJva2U9IiNkM2UyZmYiIHN0cm9rZS13aWR0aD0iMi4zIiBkPSJNMTMgMjQgMiAxNlEwIDMxIDE0IDM2TTM1IDI0IDQ2IDE2UTQ4IDMxIDM0IDM2Ii8+PHBhdGggZmlsbD0iI2ZmYzkzYyIgc3Ryb2tlPSIjZDNlMmZmIiBzdHJva2Utd2lkdGg9IjIuNSIgZD0iTTkgMjVROSAxMiAyNCAxMlQzOSAyNVYzMVEzOSA0NCAyNCA0NFQ5IDMxWiIvPjxwYXRoIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIwIiBkPSJNMTEgMjZRMTEgMTYgMjQgMjFRMzcgMTYgMzcgMjZDMzcgMzggMTEgMzggMTEgMjZaIi8+PGNpcmNsZSBmaWxsPSIjMTAyZDZjIiBjeD0iMTgiIGN5PSIyNS41IiByPSIzLjgiLz48Y2lyY2xlIGZpbGw9IiMxMDJkNmMiIGN4PSIzMCIgY3k9IjI1LjUiIHI9IjMuOCIvPjxwYXRoIGZpbGw9IiMxMDJkNmMiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIwIiBkPSJNMjEgMzAgMjQgMjcgMjcgMzAgMjQgMzRaIi8+PHBhdGggZmlsbD0iIzc3OWZmZiIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjAiIGQ9Ik0xMSAzNFEyNCAzOSAzNyAzNEwzNCA0MVEyNCA0NiAxNCA0MVoiLz48cGF0aCBmaWxsPSIjMjg1NWYzIiBzdHJva2U9IiNkM2UyZmYiIHN0cm9rZS13aWR0aD0iMi42IiBkPSJNMyAxMCAyMyAyIDQ1IDggMjUgMTZaIi8+PC9nPjwvc3ZnPg==" />
     <title>올리, 입학부터 졸업까지</title>
-    <!-- 링크 미리보기. 글은 화면에 있는 말이고 그림은 실제 첫 화면이다. 메신저는 온전한 주소만 읽으므로,
-         그림(owl/og.jpg)을 바꾸면 빌드가 붙이는 이름에 맞춰 og:image도 바꾼다. -->
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="ko_KR" />
     <meta property="og:url" content="https://shan1343.github.io/olli/" />
@@ -41,122 +40,12 @@ THE SOFTWARE.
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="image_src" href="./assets/og-D3Yz7cyw.jpg" />
-    <script>
-      try {
-        const dark = localStorage.getItem('graduation.theme') === 'dark'
-        document.documentElement.classList.toggle('dark', dark)
-        document.documentElement.dataset.theme = dark ? 'dark' : 'light'
-      } catch {}
-    </script>
-    <script>
-      // Which screen opens first: the same choice as firstDemoVisit() in owl/visit.ts. It only picks the frame shown
-      // while loading and the files to fetch early, so a wrong guess costs a download and nothing else.
-      (function () {
-        const files = {"landing":["assets/index-DNJxyTrO.js","assets/react-BR83dhEY.js","assets/index-C5IKgCPZ.css","assets/Gate-CPC4zr79.js","assets/usePageState-B-d6Bfcz.js","assets/KakaoNotice-uHO3F2Yq.js","assets/KakaoNotice-BmB6Mg0I.css","assets/plan-landing-BvWegn70.woff2"],"plan":["assets/index-DNJxyTrO.js","assets/react-BR83dhEY.js","assets/index-C5IKgCPZ.css","assets/PlannerApp-Ca88Zoxm.js","assets/crsHistory-ZnU5tP8y.js","assets/KakaoNotice-uHO3F2Yq.js","assets/KakaoNotice-BmB6Mg0I.css","assets/motion-D5HdG3R-.js","assets/drag-CRJq8Y_3.js","assets/PlannerApp-Be3ottCF.css"],"next":["assets/PlannerApp-Ca88Zoxm.js","assets/crsHistory-ZnU5tP8y.js","assets/motion-D5HdG3R-.js","assets/drag-CRJq8Y_3.js","assets/PlannerApp-Be3ottCF.css","assets/SnuTools-BPQC2emQ.js","assets/SnuAdvancedSearchModal-D9hBRdlM.js","assets/reopened-BfBH3fX_.js","assets/file-up-Xb6Piri1.js","assets/tabs-Bl41OFTv.js","assets/OnboardingModal-DcUsANTW.js","assets/onboarding-zHnchvg4.js","assets/onboarding-ETTJFoPp.css","assets/chevron-left-CEs3gdgO.js","assets/plan-app-B-IkuWN_.woff2"]}
-        const query = new URLSearchParams(location.search), entry = query.get('entry')
-        let seen = false
-        for (const store of ['localStorage', 'sessionStorage']) {
-          try { seen = seen || window[store].getItem('graduation.v34.entry') === 'seen' } catch {}
-        }
-        const first = '1' === '1' && !/^[abc]$/.test(query.get('home') || '') && !location.hash &&
-          entry !== 'skip' && entry !== 'map' && (entry === 'first' || !seen)
-        document.documentElement.dataset.boot = first ? 'landing' : 'plan'
-        function fetchFiles(list, later) {
-          for (const file of list) {
-            const link = document.createElement('link'), script = file.endsWith('.js')
-            link.rel = script ? 'modulepreload' : later ? 'prefetch' : 'preload'
-            if (!script) link.as = file.endsWith('.css') ? 'style' : 'font'
-            link.crossOrigin = ''
-            link.href = './' + file
-            document.head.append(link)
-          }
-        }
-        fetchFiles(first ? files.landing : files.plan)
-        const font = files.landing.find(file => file.endsWith('.woff2'))
-        if (first && font) new FontFace('Plan', 'url(./' + font + ')', { weight: '100 900' }).load().then(face => document.fonts.add(face), () => {})
-        // 이야기가 오지 못해 계획 화면이 대신 열리면 여는 장면도 함께 걷는다.
-        if (first) new MutationObserver((_, watch) => {
-          if (document.getElementById('boot') || !document.body || !document.getElementById('root')) return
-          watch.disconnect()
-          if (!document.querySelector('.olli-gate')) document.getElementById('boot-story')?.remove()
-        }).observe(document.documentElement, { childList: true, subtree: true })
-        if (first) addEventListener('message', function next(event) {
-          if (event.data !== 'olli:ready' || event.origin !== location.origin) return
-          removeEventListener('message', next)
-          fetchFiles(files.next, true)
-        })
-      })()
-    </script>
-    <style>
-      /* The frame of the first screen, painted before any script. It leaves when the real screen is there.
-         A system font: asking for the page's own here would take the line from the scripts. */
-      #boot { position: fixed; inset: 0; overflow: hidden; background: #f7f7f8; color: #64748b; font: 400 14px/1.45 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif; --line: rgba(15, 23, 42, .06); --pane: #fff; --edge: rgba(15, 23, 42, .08) }
-      .dark #boot { background: #0b0c0e; color: #a3b0c2; --line: rgba(255, 255, 255, .06); --pane: #111214; --edge: rgba(255, 255, 255, .07) }
-      #boot p { margin: 0 }
-      #boot button { padding: 0; border: 0; background: none; color: inherit; font: inherit; text-decoration: underline; cursor: pointer }
-      #boot .b-landing { display: none }
-      #boot i { display: block; border-radius: 8px; background: var(--line) }
-      #boot .b-plan { display: grid; grid-template-columns: 232px minmax(0, 1fr); height: 100%; box-sizing: border-box; padding: 12px 12px 12px 0 }
-      #boot .b-rail { display: grid; align-content: start; gap: 12px; padding: 14px 16px }
-      #boot .b-rail i { height: 32px }
-      #boot .b-main { display: grid; grid-template-rows: 44px 78px 44px 1fr; gap: 14px 16px; grid-template-columns: repeat(2, 1fr); padding: 28px 32px 0; border-radius: 12px; background: var(--pane); box-shadow: 0 0 0 1px var(--edge) }
-      #boot .b-main > :not(.b-term) { grid-column: 1 / -1 }
-      #boot .b-term { border-radius: 14px 14px 0 0 }
-      @media (max-width: 63.99rem) {
-        #boot .b-plan { grid-template-columns: minmax(0, 1fr); padding: 0 }
-        #boot .b-rail { display: none }
-        #boot .b-main { padding: 16px 16px 0; border-radius: 0 }
-        #boot .b-term { grid-column: 1 / -1 }
-        #boot .b-term + .b-term { display: none }
-      }
-      [data-boot=landing] #boot { display: grid; place-items: center; background: #0b1f4b; color: #fff; font: 600 16px/1.5 sans-serif }
-      [data-boot=landing] #boot .b-plan { display: none }
-      [data-boot=landing] #boot .b-landing { display: block }
-      #boot:has(~ div .planner-loading button) { display: none }
-    </style>
-    <style>
-      /* 앱이 준비되는 동안 빈 화면 대신 첫 말풍선이 비어 있는 채로 깜빡인다(구글 Parisian Love youtu.be/nnsSUqgkDwU 0~2.5초).
-         approved.html의 여는 장면과 같은 자리이고, 그쪽이 다 그려지면 걷힌다(owl/Gate.tsx). */
-      #boot-story { display: none; position: fixed; inset: 0; z-index: 2147483551; overflow: hidden; background: #0b1f4b; color: #fff; font: 400 16px/1.55 Plan, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; word-break: keep-all; --out: cubic-bezier(.22,.8,.26,1) }
-      [data-boot=landing] #boot-story { display: block }
-      #boot-story * { box-sizing: border-box; margin: 0; padding: 0 }
-      #boot-story .open { position: absolute; left: 0; right: 0; top: 76px; bottom: 0; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 0 20px 24px }
-      #boot-story .stack { display: flex; flex-direction: column; align-items: flex-start; gap: 20px }
-      #boot-story .say { position: relative }
-      #boot-story .words { padding-left: 66px }
-      #boot-story .ghost { position: absolute; left: 0; bottom: 0; width: 58px; animation: boot-bob calc(2600ms * var(--motion-scale, 1)) ease-in-out infinite alternate }
-      @keyframes boot-bob { from { transform: translateY(-6px) rotate(-3deg) } to { transform: translateY(4px) rotate(3deg) } }
-      #boot-story svg { display: block; width: 100%; height: auto; overflow: visible }
-      #boot-story .who { font-size: 15px; color: #b9c6e6; margin-bottom: 8px } #boot-story .who b { color: #fff; font-weight: 700; margin-right: 8px }
-      #boot-story .worry { display: inline-block; background: #fff; color: #0b1f4b; border-radius: 6px 20px 20px 20px; padding: 14px 22px; font-size: 23px; line-height: 1.5; font-weight: 700; letter-spacing: -.022em; text-wrap: balance }
-      #boot-story .worry span { text-wrap: balance } #boot-story .grad .worry { background: #ffcf3d }
-      #boot-story .note { position: fixed; right: 20px; bottom: 12px; margin: 0; font-size: 11px }
-      @media (max-aspect-ratio:93/100) {
-        #boot-story .open { top: 108px; padding: 0 18px 60px } #boot-story .stack { gap: 14px }
-        #boot-story .words { padding-left: 50px } #boot-story .ghost { width: 44px } #boot-story .who { font-size: 13px; margin-bottom: 5px }
-        #boot-story .worry { font-size: 16px; padding: 11px 14px; border-radius: 5px 16px 16px 16px } #boot-story .worry span { display: block } 
-      }
-      @media (min-aspect-ratio:93/100) and (max-height:740px) {
-        #boot-story .open { justify-content: safe center; padding-bottom: 84px } #boot-story .stack { gap: clamp(6px,1.9vh,14px) }
-        #boot-story .who { margin-bottom: clamp(2px,.8vh,6px); font-size: 14px } #boot-story .worry { font-size: clamp(17px,3.1vh,21px); padding: clamp(6px,1.4vh,10px) 20px } #boot-story .ghost { width: 48px } 
-      }
-      @media (min-aspect-ratio:93/100) and (max-height:480px) {
-        #boot-story .open { top: 46px; padding: 0 24px 58px } #boot-story .stack { display: grid; grid-template-columns: auto auto; gap: 8px 22px }
-        #boot-story .words { padding-left: 46px } #boot-story .ghost { width: 38px } #boot-story .who { margin-bottom: 3px; font-size: 12px }
-        #boot-story .worry { font-size: 14.5px; padding: 7px 13px; border-radius: 5px 14px 14px 14px } #boot-story .worry span { display: block } 
-      }
-      @media (max-aspect-ratio:93/100) and (max-height:690px) { #boot-story .open { justify-content: safe center; padding-bottom: 76px } #boot-story .stack { gap: 10px }  }
-      @media (max-aspect-ratio:93/100) and (max-height:620px) {
-        #boot-story .open { padding-bottom: 74px } #boot-story .stack { gap: 7px } #boot-story .who { margin-bottom: 2px; font-size: 12px } #boot-story .ghost { width: 38px }
-        #boot-story .worry { font-size: 14.5px; line-height: 1.35; padding: 7px 12px } 
-      }
-      #boot-story .say + .say, #boot-story .note, #boot-story .rest { visibility: hidden } #boot-story .rest { font-style: normal }
-      #boot-story .caret { position: relative } #boot-story .caret::after { content: ''; position: absolute; left: 1px; top: .08em; width: 2px; height: 1.1em; border-radius: 1px; background: currentColor; animation: boot-caret 1.06s steps(1) infinite }
-      @keyframes boot-caret { 50% { opacity: 0 } }
-      @media (prefers-reduced-motion:reduce) { #boot-story *, #boot-story *::after { animation: none !important } }
-    </style>
+    <script>try{const dark=localStorage.getItem("graduation.theme")==="dark";document.documentElement.classList.toggle("dark",dark);document.documentElement.dataset.theme=dark?"dark":"light"}catch{}</script>
+    <script>(function(){const files={landing:[],plan:[],next:[]};const query=new URLSearchParams(location.search),entry=query.get("entry");let seen=false;for(const store of["localStorage","sessionStorage"]){try{seen=seen||window[store].getItem("graduation.v34.entry")==="seen"}catch{}}const first=!/^[abc]$/.test(query.get("home")||"")&&!location.hash&&entry!=="skip"&&entry!=="map"&&(entry==="first"||!seen);document.documentElement.dataset.boot=first?"landing":"plan";function fetchFiles(list,later){for(const file of list){const link=document.createElement("link"),script=file.endsWith(".js");link.rel=script?"modulepreload":later?"prefetch":"preload";if(!script)link.as=file.endsWith(".css")?"style":"font";link.crossOrigin="";link.href="./"+file;document.head.append(link)}}fetchFiles(first?files.landing:files.plan);const font=files.landing.find(file=>file.endsWith(".woff2"));if(first&&font)new FontFace("Plan","url(./"+font+")",{weight:"100 900"}).load().then(face=>document.fonts.add(face),()=>{});if(first)new MutationObserver((_,watch)=>{if(document.getElementById("boot")||!document.body||!document.getElementById("root"))return;watch.disconnect();if(!document.querySelector(".olli-gate"))document.getElementById("boot-story")?.remove()}).observe(document.documentElement,{childList:true,subtree:true});if(first)addEventListener("message",function next(event){if(event.data!=="olli:ready"||event.origin!==location.origin)return;removeEventListener("message",next);fetchFiles(files.next,true)})})();</script>
+    <style>#boot{position:fixed;inset:0;overflow:hidden;background:#f7f7f8;color:#64748b;font:400 14px/1.45 "Malgun Gothic","Apple SD Gothic Neo",sans-serif;--line: rgba(15, 23, 42, .06);--pane: #fff;--edge: rgba(15, 23, 42, .08) }.dark #boot{background:#0b0c0e;color:#a3b0c2;--line: rgba(255, 255, 255, .06);--pane: #111214;--edge: rgba(255, 255, 255, .07) }#boot p{margin:0}#boot button{padding:0;border:0;background:none;color:inherit;font:inherit;text-decoration:underline;cursor:pointer}#boot .b-landing{display:none}#boot i{display:block;border-radius:8px;background:var(--line)}#boot .b-plan{display:grid;grid-template-columns:232px minmax(0,1fr);height:100%;box-sizing:border-box;padding:12px 12px 12px 0}#boot .b-rail{display:grid;align-content:start;gap:12px;padding:14px 16px}#boot .b-rail i{height:32px}#boot .b-main{display:grid;grid-template-rows:44px 78px 44px 1fr;gap:14px 16px;grid-template-columns:repeat(2,1fr);padding:28px 32px 0;border-radius:12px;background:var(--pane);box-shadow:0 0 0 1px var(--edge)}#boot .b-main>:not(.b-term){grid-column:1 / -1}#boot .b-term{border-radius:14px 14px 0 0}@media(max-width:63.99rem){#boot .b-plan{grid-template-columns:minmax(0,1fr);padding:0}#boot .b-rail{display:none}#boot .b-main{padding:16px 16px 0;border-radius:0}#boot .b-term{grid-column:1 / -1}#boot .b-term+.b-term{display:none}}[data-boot=landing] #boot{display:grid;place-items:center;background:#0b1f4b;color:#fff;font:600 16px/1.5 sans-serif}[data-boot=landing] #boot .b-plan{display:none}[data-boot=landing] #boot .b-landing{display:block}#boot:has(~div .planner-loading button){display:none}</style>
+    <style>#boot-story{display:none;position:fixed;inset:0;z-index:2147483551;overflow:hidden;background:#0b1f4b;color:#fff;font:400 16px/1.55 Plan,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;--out: cubic-bezier(.22,.8,.26,1) }[data-boot=landing] #boot-story{display:block}#boot-story *{box-sizing:border-box;margin:0;padding:0}#boot-story .open{position:absolute;left:0;right:0;top:76px;bottom:0;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:0 20px 24px}#boot-story .stack{display:flex;flex-direction:column;align-items:flex-start;gap:20px}#boot-story .say{position:relative}#boot-story .words{padding-left:66px}#boot-story .ghost{position:absolute;left:0;bottom:0;width:58px;animation:boot-bob calc(2600ms * var(--motion-scale, 1)) ease-in-out infinite alternate}@keyframes boot-bob{from{transform:translateY(-6px) rotate(-3deg)}to{transform:translateY(4px) rotate(3deg)}}#boot-story svg{display:block;width:100%;height:auto;overflow:visible}#boot-story .who{font-size:15px;color:#b9c6e6;margin-bottom:8px}#boot-story .who b{color:#fff;font-weight:700;margin-right:8px}#boot-story .worry{display:inline-block;background:#fff;color:#0b1f4b;border-radius:6px 20px 20px 20px;padding:14px 22px;font-size:23px;line-height:1.5;font-weight:700;letter-spacing:-.022em;text-wrap:balance}#boot-story .worry span{text-wrap:balance}#boot-story .grad .worry{background:#ffcf3d}#boot-story .note{position:fixed;right:20px;bottom:12px;margin:0;font-size:11px}@media(max-aspect-ratio:93/100){#boot-story .open{top:108px;padding:0 18px 60px}#boot-story .stack{gap:14px}#boot-story .words{padding-left:50px}#boot-story .ghost{width:44px}#boot-story .who{font-size:13px;margin-bottom:5px}#boot-story .worry{font-size:16px;padding:11px 14px;border-radius:5px 16px 16px 16px}#boot-story .worry span{display:block}}@media(min-aspect-ratio:93/100)and (max-height:740px){#boot-story .open{justify-content:safe center;padding-bottom:84px}#boot-story .stack{gap:clamp(6px,1.9vh,14px)}#boot-story .who{margin-bottom:clamp(2px,.8vh,6px);font-size:14px}#boot-story .worry{font-size:clamp(17px,3.1vh,21px);padding:clamp(6px,1.4vh,10px) 20px}#boot-story .ghost{width:48px}}@media(min-aspect-ratio:93/100)and (max-height:480px){#boot-story .open{top:46px;padding:0 24px 58px}#boot-story .stack{display:grid;grid-template-columns:auto auto;gap:8px 22px}#boot-story .words{padding-left:46px}#boot-story .ghost{width:38px}#boot-story .who{margin-bottom:3px;font-size:12px}#boot-story .worry{font-size:14.5px;padding:7px 13px;border-radius:5px 14px 14px 14px}#boot-story .worry span{display:block}}@media(max-aspect-ratio:93/100)and (max-height:690px){#boot-story .open{justify-content:safe center;padding-bottom:76px}#boot-story .stack{gap:10px}}@media(max-aspect-ratio:93/100)and (max-height:620px){#boot-story .open{padding-bottom:74px}#boot-story .stack{gap:7px}#boot-story .who{margin-bottom:2px;font-size:12px}#boot-story .ghost{width:38px}#boot-story .worry{font-size:14.5px;line-height:1.35;padding:7px 12px}}#boot-story .say+.say,#boot-story .note,#boot-story .rest{visibility:hidden}#boot-story .rest{font-style:normal}#boot-story .caret{position:relative}#boot-story .caret::after{content:"";position:absolute;left:1px;top:.08em;width:2px;height:1.1em;border-radius:1px;background:currentColor;animation:boot-caret 1.06s steps(1) infinite}@keyframes boot-caret{50%{opacity:0}}@media(prefers-reduced-motion:reduce){#boot-story *,#boot-story *::after{animation:none!important}}</style>
 
-    <script type="module" crossorigin src="./assets/index-DNJxyTrO.js"></script>
+    <script type="module" crossorigin src="./assets/index-BRA0rHXc.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/react-BR83dhEY.js">
     <link rel="stylesheet" crossorigin href="./assets/index-C5IKgCPZ.css">
   </head>
