@@ -1,6 +1,6 @@
 {
   "name": "olli",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "서울대 학과와 학번별 졸업요건을 올리의 계산기로 계산해, 무엇이 왜 모자란지 근거와 함께 알려 줍니다.",
   "homepage": "https://shan1343.github.io/olli/",
   "skills": "./skills/",
